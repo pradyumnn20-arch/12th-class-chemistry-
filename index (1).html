@@ -1,0 +1,2186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Class 12 Chemistry – Complete Notes (CBSE/NCERT) | Physical, Inorganic, Organic</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Student-friendly Class 12 Chemistry notes (CBSE/NCERT). Physical, Inorganic, Organic. Simple language, formulas, solved numericals, diagrams, PYQs, practice. NEET/JEE foundation.">
+  <meta name="keywords" content="Class 12 Chemistry, CBSE, NCERT, Physical, Organic, Inorganic, Notes, Formulas, PYQ, NEET, JEE">
+  <meta name="theme-color" content="#0a6cff">
+  <meta property="og:title" content="Class 12 Chemistry – Complete Notes (CBSE/NCERT)">
+  <meta property="og:description" content="Simple, exam-focused notes with formulas, numericals, diagrams, PYQs, and practice.">
+  <meta property="og:type" content="website">
+  <style>
+    :root{
+      --bg:#f6fafc;
+      --surface:#ffffff;
+      --text:#0e2137;
+      --muted:#5d6b7a;
+      --primary:#0a6cff;
+      --secondary:#00b894;
+      --accent:#845ef7;
+      --warning:#ffb020;
+      --danger:#ff5d5d;
+      --ring:rgba(10,108,255,.15);
+      --shadow:0 8px 24px rgba(15, 23, 42, .08);
+      --radius:14px;
+      --nav-h:64px;
+      --code:#111827;
+      --code-bg:#eef2ff;
+      --chip:#e9f3ff;
+    }
+    .dark{
+      --bg:#0b1220;
+      --surface:#0f1a2b;
+      --text:#e6edf5;
+      --muted:#94a3b8;
+      --primary:#66a3ff;
+      --secondary:#29d3b0;
+      --accent:#a78bfa;
+      --ring:rgba(102,163,255,.2);
+      --shadow:0 12px 28px rgba(0,0,0,.45);
+      --code:#f8fafc;
+      --code-bg:#0d1322;
+      --chip:#0f2748;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;background:linear-gradient(180deg,var(--bg),#fefefe 40%);
+      color:var(--text);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,"Helvetica Neue",Arial,sans-serif;
+    }
+    a{color:var(--primary);text-decoration:none}
+    img{max-width:100%;display:block}
+    .container{width:min(1140px,92%);margin-inline:auto}
+    .hidden{display:none!important}
+    .btn{
+      display:inline-flex;align-items:center;gap:.5rem;padding:.7rem 1rem;border-radius:12px;border:1px solid transparent;
+      background:var(--surface);color:var(--text);box-shadow:var(--shadow);transition:transform .15s ease,box-shadow .2s ease,background .2s ease,border .2s ease;
+      cursor:pointer;font-weight:600
+    }
+    .btn:hover{transform:translateY(-2px)}
+    .btn-primary{background:linear-gradient(135deg,var(--primary),#1fb6ff);color:#fff;border-color:transparent}
+    .btn-outline{background:transparent;border-color:rgba(148,163,184,.3)}
+    .btn-ghost{background:transparent;box-shadow:none}
+    .badge{display:inline-flex;align-items:center;gap:.4rem;padding:.35rem .6rem;border-radius:999px;background:var(--chip);color:#0a3a79;font-weight:600;font-size:.85rem}
+    .badge .dot{width:8px;height:8px;border-radius:999px;background:var(--primary)}
+    header.nav{
+      position:sticky;top:0;z-index:40;background:rgba(255,255,255,.7);
+      backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(148,163,184,.25);
+    }
+    .nav-inner{height:var(--nav-h);display:flex;align-items:center;justify-content:space-between;gap:1rem}
+    .brand{display:flex;align-items:center;gap:.65rem;font-weight:800}
+    .brand svg{width:28px;height:28px}
+    nav.primary{display:flex;gap:.6rem;align-items:center;flex-wrap:wrap}
+    nav.primary a{padding:.55rem .75rem;border-radius:10px;color:var(--text)}
+    nav.primary a.active,nav.primary a:hover{background:var(--chip)}
+    .spacer{flex:1}
+    .toggle{display:inline-flex;align-items:center;gap:.4rem;padding:.4rem;border-radius:10px;border:1px solid rgba(148,163,184,.3);background:var(--surface);cursor:pointer}
+    .toggle input{appearance:none;width:34px;height:18px;background:#c7d2fe;border-radius:999px;position:relative;outline:none}
+    .toggle input:after{content:"";position:absolute;top:2px;left:2px;width:14px;height:14px;background:#fff;border-radius:999px;transition:all .2s ease}
+    .toggle input:checked{background:#111827}
+    .toggle input:checked:after{left:18px;background:#66a3ff}
+    .mobile-menu-btn{display:none}
+    @media(max-width:920px){
+      nav.primary{display:none}
+      .mobile-menu-btn{display:inline-flex}
+      .mobile-drawer{position:fixed;inset:var(--nav-h) 0 auto 0;background:var(--surface);border-bottom:1px solid rgba(148,163,184,.25);display:none;z-index:35}
+      .mobile-drawer.open{display:block}
+      .mobile-drawer a{display:block;padding:1rem;border-top:1px dashed rgba(148,163,184,.25);color:var(--text)}
+      .mobile-drawer a:hover{background:var(--chip)}
+    }
+    .hero{
+      padding:3.2rem 0;background:
+      radial-gradient(1200px 450px at 80% -10%, rgba(10,108,255,.18), transparent 50%),
+      radial-gradient(900px 350px at 20% -10%, rgba(0,184,148,.18), transparent 45%);
+    }
+    .hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center}
+    @media(max-width:900px){.hero .wrap{grid-template-columns:1fr}}
+    .hero h1{font-size:2.2rem;line-height:1.2;margin:.2rem 0}
+    .sub{color:var(--muted);max-width:56ch}
+    .hero-figure{
+      background:conic-gradient(from 90deg at 50% 50%, #e6f1ff, #f8fffb, #eef7ff);border-radius:24px;padding:1rem;border:1px solid rgba(148,163,184,.3);
+      box-shadow:var(--shadow)
+    }
+    .grid{display:grid;gap:1rem}
+    .grid.cols-3{grid-template-columns:repeat(3,1fr)}
+    .grid.cols-4{grid-template-columns:repeat(4,1fr)}
+    .grid.resp-2{grid-template-columns:repeat(2,1fr)}
+    .grid.resp-1{grid-template-columns:1fr}
+    @media(max-width:900px){
+      .grid.cols-4,.grid.cols-3,.grid.resp-2{grid-template-columns:1fr 1fr}
+    }
+    @media(max-width:640px){
+      .grid.cols-4,.grid.cols-3,.grid.resp-2{grid-template-columns:1fr}
+    }
+    .card{
+      background:var(--surface);border:1px solid rgba(148,163,184,.25);border-radius:var(--radius);
+      padding:1rem;box-shadow:var(--shadow);transition:transform .15s ease,box-shadow .2s ease,border .2s ease
+    }
+    .card:hover{transform:translateY(-3px);box-shadow:0 14px 32px rgba(15,23,42,.12);border-color:rgba(10,108,255,.3)}
+    .card .title{font-weight:700;margin:.2rem 0}
+    .card .desc{color:var(--muted);font-size:.95rem}
+    .pill{display:inline-flex;align-items:center;gap:.5rem;padding:.35rem .6rem;border-radius:999px;background:var(--chip);color:#084ea6;font-weight:700;font-size:.8rem}
+    .flex{display:flex}
+    .flex-col{display:flex;flex-direction:column}
+    .gap-1{gap:.5rem}.gap-2{gap:1rem}.gap-3{gap:1.5rem}
+    .between{justify-content:space-between}.center{justify-content:center;align-items:center}
+    .page{display:none;padding:2rem 0}
+    .page.active{display:block}
+    .section-title{font-size:1.5rem;margin:1.2rem 0 .6rem}
+    .muted{color:var(--muted)}
+    .icon{width:36px;height:36px}
+    .subject-card{display:flex;gap:.9rem;align-items:center}
+    .subject-card .icon{flex:0 0 42px;width:42px;height:42px}
+    .chip{padding:.25rem .55rem;border-radius:999px;background:var(--chip);display:inline-block;color:#0a3a79;font-weight:700;font-size:.75rem}
+    .list{margin:.4rem 0;padding-left:1.2rem}
+    .list li{margin:.25rem 0}
+    .highlight{background:linear-gradient(135deg,#e9f1ff,#f2fff9);border:1px solid rgba(148,163,184,.3);border-left:4px solid var(--primary);padding:1rem;border-radius:12px}
+    .formula{background:var(--code-bg);border:1px dashed rgba(148,163,184,.35);border-left:4px solid var(--accent);padding:.75rem 1rem;border-radius:10px;font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,"Courier New",monospace;color:var(--code)}
+    .note{background:linear-gradient(135deg,#fff7e6,#fff);border:1px solid rgba(255,176,32,.35);border-left:4px solid var(--warning);padding:1rem;border-radius:12px}
+    .success{border-left-color:var(--secondary)!important}
+    .warning{border-left-color:var(--warning)!important}
+    .danger{border-left-color:var(--danger)!important}
+    .chapter-header{position:relative;margin-bottom:1rem;display:flex;flex-direction:column;gap:.5rem}
+    .chapter-meta{display:flex;gap:.6rem;flex-wrap:wrap}
+    .chapter-nav{
+      position:sticky;top:calc(var(--nav-h) + 6px);z-index:25;background:var(--surface);
+      border:1px solid rgba(148,163,184,.3);border-radius:12px;padding:.5rem;box-shadow:var(--shadow);overflow:auto;white-space:nowrap
+    }
+    .chapter-nav a{display:inline-block;margin:.2rem .25rem;padding:.45rem .75rem;border-radius:999px;color:var(--text);background:var(--chip);font-weight:600}
+    .chapter-nav a:hover{background:rgba(10,108,255,.12)}
+    .two-col{display:grid;grid-template-columns:2fr 1fr;gap:1rem}
+    @media(max-width:980px){.two-col{grid-template-columns:1fr}}
+    .diagram{
+      background:linear-gradient(180deg,#fafcff,#f7fbfe);border:1px solid rgba(148,163,184,.35);border-radius:14px;padding:.75rem;
+    }
+    .diagram .cap{font-size:.9rem;color:var(--muted);margin-top:.35rem}
+    .diagram svg{width:100%;height:auto}
+    .zoomable{cursor:zoom-in}
+    .modal{
+      position:fixed;inset:0;background:rgba(2,6,23,.6);display:none;align-items:center;justify-content:center;padding:1rem;z-index:60
+    }
+    .modal.open{display:flex}
+    .modal .modal-body{background:var(--surface);border-radius:14px;max-width:min(1000px,95vw);max-height:85vh;overflow:auto;padding:1rem;border:1px solid rgba(148,163,184,.35)}
+    .modal .modal-body .cap{color:var(--muted);margin-top:.5rem}
+    .sticky-cta{position:fixed;right:12px;bottom:12px;display:flex;flex-direction:column;gap:.5rem;z-index:45}
+    .fab{width:46px;height:46px;border-radius:999px;display:flex;align-items:center;justify-content:center;border:1px solid rgba(148,163,184,.35);background:var(--surface);box-shadow:var(--shadow);cursor:pointer}
+    .fab.primary{background:linear-gradient(135deg,var(--primary),#1fb6ff);color:#fff;border-color:transparent}
+    .footer{padding:2rem 0;margin-top:2rem;border-top:1px solid rgba(148,163,184,.25);background:linear-gradient(180deg,#fff,rgba(230,241,255,.45))}
+    .kbd{background:var(--chip);border:1px solid rgba(148,163,184,.35);border-bottom-width:3px;padding:.1rem .35rem;border-radius:6px;font-family:ui-monospace,monospace}
+    .table{width:100%;border-collapse:separate;border-spacing:0;border:1px solid rgba(148,163,184,.35);border-radius:12px;overflow:hidden}
+    .table th,.table td{padding:.65rem .75rem;border-bottom:1px solid rgba(148,163,184,.25)}
+    .table thead th{background:linear-gradient(180deg,#f4f8ff,#ffffff)}
+    .table tr:last-child td{border-bottom:none}
+    details{background:var(--surface);border:1px solid rgba(148,163,184,.35);border-radius:12px;padding:.55rem .8rem}
+    details[open]{box-shadow:var(--shadow)}
+    .input,.textarea,select{
+      width:100%;padding:.7rem .8rem;border-radius:10px;border:1px solid rgba(148,163,184,.45);background:var(--surface);color:var(--text)
+    }
+    .textarea{min-height:120px;resize:vertical}
+    .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  </style>
+</head>
+<body>
+  <!-- Sticky Top Navigation -->
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#home" class="brand" data-route="home" aria-label="Home">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a6cff"/><stop offset="1" stop-color="#00b894"/></linearGradient></defs><path fill="url(#g1)" d="M20 6h24l-3 8-1 2 10 26a12 12 0 1 1-22 9L18 17l-1-2-3-9h6Zm6 11 9 26a6 6 0 1 0 11-4L37 17H26Z"/></svg>
+        <span>Class 12 Chemistry</span>
+        <span class="badge"><span class="dot"></span>NCERT Aligned</span>
+      </a>
+      <nav class="primary" aria-label="Primary">
+        <a href="#home" data-route="home" class="active">Home</a>
+        <a href="#chapters" data-route="chapters">Chapters</a>
+        <a href="#physical" data-route="physical">Physical</a>
+        <a href="#inorganic" data-route="inorganic">Inorganic</a>
+        <a href="#organic" data-route="organic">Organic</a>
+        <a href="#extras" data-route="formulas">Extras</a>
+      </nav>
+      <div class="spacer"></div>
+      <label class="toggle" title="Toggle dark mode">
+        <span class="sr">Dark mode</span>
+        <input type="checkbox" id="darkToggle">
+        <span>Dark</span>
+      </label>
+      <button class="btn btn-ghost mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+    <div class="mobile-drawer" id="mobileDrawer">
+      <a href="#home" data-route="home">Home</a>
+      <a href="#chapters" data-route="chapters">Chapters</a>
+      <a href="#physical" data-route="physical">Physical Chemistry</a>
+      <a href="#inorganic" data-route="inorganic">Inorganic Chemistry</a>
+      <a href="#organic" data-route="organic">Organic Chemistry</a>
+      <a href="#formulas" data-route="formulas">Formula Sheet</a>
+      <a href="#trends" data-route="trends">Tables & Trends</a>
+      <a href="#practice" data-route="practice">Practice Questions</a>
+      <a href="#reaction-chart" data-route="reaction-chart">Reaction Chart</a>
+      <a href="#named-reactions" data-route="named-reactions">Named Reactions</a>
+      <a href="#downloads" data-route="downloads">Downloads</a>
+      <a href="#about" data-route="about">About</a>
+      <a href="#contact" data-route="contact">Contact</a>
+    </div>
+  </header>
+
+  <!-- HOME PAGE -->
+  <section class="page active" id="home">
+    <div class="hero">
+      <div class="container wrap">
+        <div>
+          <span class="pill"><svg class="icon" viewBox="0 0 24 24" fill="none"><path d="M4 4h16v3H4zM7 7v13h10V7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Class 12 Chemistry – CBSE/NCERT</span>
+          <h1>Class 12 Chemistry – Complete Notes</h1>
+          <p class="sub">Simple notes, exam-focused explanations, and step-by-step solved problems. Perfect for Board Exams and NEET/JEE foundation. Learn Physical, Inorganic, and Organic Chemistry with clean diagrams and formula boxes.</p>
+          <div class="flex gap-2" style="margin:.9rem 0 1.2rem">
+            <a class="btn btn-primary" href="#chapters" data-route="chapters">Start Learning</a>
+            <a class="btn btn-outline" href="#chapters" data-route="chapters">Chapter List</a>
+            <a class="btn" href="#downloads" data-route="downloads">Download Notes</a>
+          </div>
+          <div class="grid resp-2">
+            <div class="highlight"><strong>Benefits:</strong>
+              <ul class="list">
+                <li>✔ Easy Language</li>
+                <li>✔ NCERT Aligned</li>
+                <li>✔ Numericals Explained</li>
+                <li>✔ Diagrams Included</li>
+              </ul>
+            </div>
+            <div class="card">
+              <div class="title">Quick Access</div>
+              <div class="flex gap-2">
+                <a class="badge" href="#physical" data-route="physical"><span class="dot"></span>Physical</a>
+                <a class="badge" href="#inorganic" data-route="inorganic"><span class="dot"></span>Inorganic</a>
+                <a class="badge" href="#organic" data-route="organic"><span class="dot"></span>Organic</a>
+              </div>
+              <div class="muted" style="margin-top:.5rem">Short topics. Key formulas. Exam tips. Previous Year Questions.</div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-figure">
+          <svg viewBox="0 0 680 420" role="img" aria-label="Chemistry concept illustration">
+            <defs>
+              <linearGradient id="c1" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#0a6cff"/><stop offset="1" stop-color="#00b894"/>
+              </linearGradient>
+              <filter id="blur1"><feGaussianBlur in="SourceGraphic" stdDeviation="10"/></filter>
+            </defs>
+            <rect x="10" y="10" width="660" height="400" rx="20" fill="#ffffff"/>
+            <g opacity=".2" filter="url(#blur1)">
+              <circle cx="120" cy="120" r="40" fill="#0a6cff"/>
+              <circle cx="200" cy="320" r="30" fill="#00b894"/>
+              <circle cx="500" cy="180" r="50" fill="#845ef7"/>
+            </g>
+            <g>
+              <text x="40" y="60" fill="#0a6cff" font-weight="700" font-size="22">Chemistry Map</text>
+              <g transform="translate(40,90)">
+                <rect width="180" height="100" rx="12" fill="#eef6ff" stroke="#bcd8ff"/>
+                <text x="16" y="28" font-weight="700" fill="#0a3a79">Physical</text>
+                <text x="16" y="52" fill="#415a77" font-size="14">Solid State, Solutions,</text>
+                <text x="16" y="72" fill="#415a77" font-size="14">Electrochem, Kinetics...</text>
+              </g>
+              <g transform="translate(250,90)">
+                <rect width="180" height="100" rx="12" fill="#eefdf7" stroke="#bbefd9"/>
+                <text x="16" y="28" font-weight="700" fill="#046c5a">Inorganic</text>
+                <text x="16" y="52" fill="#2b4f62" font-size="14">p-Block, d/f-Block,</text>
+                <text x="16" y="72" fill="#2b4f62" font-size="14">Coordination, Metallurgy</text>
+              </g>
+              <g transform="translate(460,90)">
+                <rect width="180" height="100" rx="12" fill="#f4efff" stroke="#d7cbff"/>
+                <text x="16" y="28" font-weight="700" fill="#4b3c9e">Organic</text>
+                <text x="16" y="52" fill="#2b2b6a" font-size="14">Halo, Alcohols, Carbonyl,</text>
+                <text x="16" y="72" fill="#2b2b6a" font-size="14">Amines, Bio, Polymers</text>
+              </g>
+              <g transform="translate(80,230)">
+                <circle cx="0" cy="0" r="14" fill="url(#c1)"/>
+                <line x1="12" y1="-10" x2="60" y2="-40" stroke="#0a6cff" stroke-width="2"/>
+                <circle cx="60" cy="-40" r="10" fill="#0a6cff"/>
+                <text x="-8" y="34" font-size="12" fill="#415a77">e− flow</text>
+              </g>
+              <g transform="translate(330,260)">
+                <rect x="0" y="0" width="160" height="100" rx="10" fill="#fff8ec" stroke="#ffd7a1"/>
+                <text x="12" y="22" font-weight="700" fill="#9a5b00">Formulas</text>
+                <text x="12" y="48" font-size="14" fill="#7a6a50">ΔG° = −nFE°</text>
+                <text x="12" y="70" font-size="14" fill="#7a6a50">k = A e^(−Ea/RT)</text>
+              </g>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <div class="container" style="padding:1.2rem 0 0">
+      <h2 class="section-title">Subjects</h2>
+      <div class="grid cols-3">
+        <a class="card subject-card" href="#physical" data-route="physical">
+          <svg class="icon" viewBox="0 0 24 24" fill="none"><path d="M4 4h16v3H4zM7 7v13h10V7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <div>
+            <div class="title">Physical Chemistry</div>
+            <div class="desc">Concepts, formulas, graphs, and numericals.</div>
+          </div>
+        </a>
+        <a class="card subject-card" href="#inorganic" data-route="inorganic">
+          <svg class="icon" viewBox="0 0 24 24" fill="none"><circle cx="8" cy="8" r="3" stroke="currentColor" stroke-width="1.6"/><circle cx="16" cy="16" r="3" stroke="currentColor" stroke-width="1.6"/><path d="M10.2 10.2l3.6 3.6" stroke="currentColor" stroke-width="1.6"/></svg>
+          <div>
+            <div class="title">Inorganic Chemistry</div>
+            <div class="desc">Trends, reactions, color, magnetism, and exceptions.</div>
+          </div>
+        </a>
+        <a class="card subject-card" href="#organic" data-route="organic">
+          <svg class="icon" viewBox="0 0 24 24" fill="none"><path d="M7 12a5 5 0 1 1 10 0v5H7z" stroke="currentColor" stroke-width="1.6"/><path d="M12 3v4M5 20h14" stroke="currentColor" stroke-width="1.6"/></svg>
+          <div>
+            <div class="title">Organic Chemistry</div>
+            <div class="desc">Mechanisms, named reactions, and conversions.</div>
+          </div>
+        </a>
+      </div>
+
+      <div class="grid resp-2" style="margin-top:1rem">
+        <div class="card">
+          <div class="title">How to use these notes</div>
+          <ul class="list">
+            <li>Read the introduction and definitions first.</li>
+            <li>Memorize formulas in the colored boxes.</li>
+            <li>Study solved numericals step-by-step.</li>
+            <li>Practice PYQs and new questions.</li>
+            <li>Revise with the summary before exam.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <div class="title">Exam Strategy</div>
+          <ul class="list">
+            <li>Board: show steps, write units, underline formulas.</li>
+            <li>NEET/JEE: practice speed + accuracy + concepts.</li>
+            <li>Use chapter-wise trends and reaction charts.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHAPTERS DIRECTORY -->
+  <section class="page" id="chapters">
+    <div class="container">
+      <h2 class="section-title">Chapter List</h2>
+      <div class="grid cols-3">
+        <div class="card">
+          <div class="title">Physical Chemistry</div>
+          <ul class="list">
+            <li><a href="#physical-solid-state" data-route="physical-solid-state">1. Solid State</a></li>
+            <li><a href="#physical-solutions" data-route="physical-solutions">2. Solutions</a></li>
+            <li><a href="#physical-electrochemistry" data-route="physical-electrochemistry">3. Electrochemistry</a></li>
+            <li><a href="#physical-kinetics" data-route="physical-kinetics">4. Chemical Kinetics</a></li>
+            <li><a href="#physical-surface" data-route="physical-surface">5. Surface Chemistry</a></li>
+          </ul>
+        </div>
+        <div class="card">
+          <div class="title">Inorganic Chemistry</div>
+          <ul class="list">
+            <li><a href="#inorganic-isolation" data-route="inorganic-isolation">1. Isolation of Elements</a></li>
+            <li><a href="#inorganic-p-block" data-route="inorganic-p-block">2. p-Block Elements</a></li>
+            <li><a href="#inorganic-df-block" data-route="inorganic-df-block">3. d- and f-Block Elements</a></li>
+            <li><a href="#inorganic-coordination" data-route="inorganic-coordination">4. Coordination Compounds</a></li>
+          </ul>
+        </div>
+        <div class="card">
+          <div class="title">Organic Chemistry</div>
+          <ul class="list">
+            <li><a href="#organic-halo" data-route="organic-halo">1. Haloalkanes & Haloarenes</a></li>
+            <li><a href="#organic-alcohols" data-route="organic-alcohols">2. Alcohols, Phenols & Ethers</a></li>
+            <li><a href="#organic-carbonyl" data-route="organic-carbonyl">3. Aldehydes, Ketones & Carboxylic Acids</a></li>
+            <li><a href="#organic-amines" data-route="organic-amines">4. Amines</a></li>
+            <li><a href="#organic-biomolecules" data-route="organic-biomolecules">5. Biomolecules</a></li>
+            <li><a href="#organic-polymers" data-route="organic-polymers">6. Polymers</a></li>
+            <li><a href="#organic-everyday" data-route="organic-everyday">7. Chemistry in Everyday Life</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="highlight" style="margin-top:1rem">
+        Tip: Press the K key to open quick navigation, or use the search in your browser (Ctrl/Cmd + F).
+      </div>
+    </div>
+  </section>
+
+  <!-- SUBJECT LANDING: PHYSICAL -->
+  <section class="page" id="physical">
+    <div class="container">
+      <div class="chapter-header">
+        <h2>Physical Chemistry</h2>
+        <div class="muted">Concepts, formulas, graphs, and solved numericals. Weightage ~35–40 marks combined.</div>
+        <div class="chapter-meta">
+          <span class="badge"><span class="dot"></span>NCERT Focus</span>
+          <span class="badge"><span class="dot"></span>PYQs Included</span>
+          <span class="badge"><span class="dot"></span>NEET/JEE Basics</span>
+        </div>
+      </div>
+      <div class="grid cols-3">
+        <a class="card" href="#physical-solid-state" data-route="physical-solid-state">
+          <div class="title">1. Solid State</div>
+          <div class="desc">Types of solids, packing, defects, density, and calculations.</div>
+        </a>
+        <a class="card" href="#physical-solutions" data-route="physical-solutions">
+          <div class="title">2. Solutions</div>
+          <div class="desc">Concentration terms, Raoult’s law, colligative properties.</div>
+        </a>
+        <a class="card" href="#physical-electrochemistry" data-route="physical-electrochemistry">
+          <div class="title">3. Electrochemistry</div>
+          <div class="desc">Galvanic cells, electrodes, Nernst equation, conductance.</div>
+        </a>
+        <a class="card" href="#physical-kinetics" data-route="physical-kinetics">
+          <div class="title">4. Chemical Kinetics</div>
+          <div class="desc">Rate, order, half-life, Arrhenius equation, graphs.</div>
+        </a>
+        <a class="card" href="#physical-surface" data-route="physical-surface">
+          <div class="title">5. Surface Chemistry</div>
+          <div class="desc">Adsorption, catalysis, colloids, emulsions.</div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SUBJECT LANDING: INORGANIC -->
+  <section class="page" id="inorganic">
+    <div class="container">
+      <div class="chapter-header">
+        <h2>Inorganic Chemistry</h2>
+        <div class="muted">Reactions, trends, and exceptions. Learn colors, shapes, and oxidation states.</div>
+        <div class="chapter-meta">
+          <span class="badge"><span class="dot"></span>Tables & Trends</span>
+          <span class="badge"><span class="dot"></span>Reactions</span>
+        </div>
+      </div>
+      <div class="grid cols-3">
+        <a class="card" href="#inorganic-isolation" data-route="inorganic-isolation">
+          <div class="title">1. Isolation of Elements</div>
+          <div class="desc">Concentration, reduction, refining; blast furnace and electrolytic steps.</div>
+        </a>
+        <a class="card" href="#inorganic-p-block" data-route="inorganic-p-block">
+          <div class="title">2. p-Block Elements</div>
+          <div class="desc">Group 15–18 properties, reactions, important compounds.</div>
+        </a>
+        <a class="card" href="#inorganic-df-block" data-route="inorganic-df-block">
+          <div class="title">3. d- and f-Block Elements</div>
+          <div class="desc">Transition metals, color, magnetism, lanthanoids, actinoids.</div>
+        </a>
+        <a class="card" href="#inorganic-coordination" data-route="inorganic-coordination">
+          <div class="title">4. Coordination Compounds</div>
+          <div class="desc">Nomenclature, bonding, hybridization, CFT, isomerism.</div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SUBJECT LANDING: ORGANIC -->
+  <section class="page" id="organic">
+    <div class="container">
+      <div class="chapter-header">
+        <h2>Organic Chemistry</h2>
+        <div class="muted">Clear mechanisms and named reactions with arrow-pushing steps.</div>
+        <div class="chapter-meta">
+          <span class="badge"><span class="dot"></span>Mechanisms</span>
+          <span class="badge"><span class="dot"></span>Conversions</span>
+        </div>
+      </div>
+      <div class="grid cols-3">
+        <a class="card" href="#organic-halo" data-route="organic-halo">
+          <div class="title">1. Haloalkanes & Haloarenes</div>
+          <div class="desc">SN1, SN2, E1, E2; reactivity and selectivity.</div>
+        </a>
+        <a class="card" href="#organic-alcohols" data-route="organic-alcohols">
+          <div class="title">2. Alcohols, Phenols & Ethers</div>
+          <div class="desc">Preparation, reactions, acidity of phenols, Williamson ether synthesis.</div>
+        </a>
+        <a class="card" href="#organic-carbonyl" data-route="organic-carbonyl">
+          <div class="title">3. Aldehydes, Ketones & Carboxylic Acids</div>
+          <div class="desc">Nucleophilic addition, Aldol, Cannizzaro, esterification.</div>
+        </a>
+        <a class="card" href="#organic-amines" data-route="organic-amines">
+          <div class="title">4. Amines</div>
+          <div class="desc">Basicity, Hofmann, Gabriel, diazonium reactions.</div>
+        </a>
+        <a class="card" href="#organic-biomolecules" data-route="organic-biomolecules">
+          <div class="title">5. Biomolecules</div>
+          <div class="desc">Carbohydrates, proteins, vitamins, nucleic acids.</div>
+        </a>
+        <a class="card" href="#organic-polymers" data-route="organic-polymers">
+          <div class="title">6. Polymers</div>
+          <div class="desc">Addition, condensation, copolymers; uses and hazards.</div>
+        </a>
+        <a class="card" href="#organic-everyday" data-route="organic-everyday">
+          <div class="title">7. Chemistry in Everyday Life</div>
+          <div class="desc">Drugs, detergents, food additives; effects and uses.</div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PHYSICAL CHAPTER: SOLID STATE -->
+  <section class="page" id="physical-solid-state">
+    <div class="container">
+      <div class="chapter-header">
+        <h2>Solid State</h2>
+        <div class="muted">Types, packing efficiency, density, defects, and calculations.</div>
+        <div class="chapter-meta">
+          <span class="badge"><span class="dot"></span>Weightage: 4–5 marks</span>
+          <span class="badge"><span class="dot"></span>Numericals</span>
+        </div>
+      </div>
+      <div class="chapter-nav" role="navigation" aria-label="Solid State sections">
+        <a data-scroll="#ss-intro">Intro</a>
+        <a data-scroll="#ss-syllabus">Syllabus</a>
+        <a data-scroll="#ss-def">Definitions</a>
+        <a data-scroll="#ss-theory">Theory</a>
+        <a data-scroll="#ss-formula">Formulas</a>
+        <a data-scroll="#ss-numericals">Solved</a>
+        <a data-scroll="#ss-diagram">Diagrams</a>
+        <a data-scroll="#ss-examples">Examples</a>
+        <a data-scroll="#ss-tips">Exam Tips</a>
+        <a data-scroll="#ss-pyq">PYQs</a>
+        <a data-scroll="#ss-practice">Practice</a>
+        <a data-scroll="#ss-summary">Summary</a>
+      </div>
+
+      <div class="two-col" id="ss-intro">
+        <div class="card">
+          <div class="title">Introduction</div>
+          <p>Solids have fixed shape and volume due to strong intermolecular forces. They can be crystalline (long-range order) or amorphous (no long-range order).</p>
+          <div id="ss-syllabus" class="highlight">
+            <strong>NCERT Syllabus Points:</strong>
+            <ul class="list">
+              <li>Classification of solids</li>
+              <li>Unit cell, crystal lattices</li>
+              <li>Packing efficiency</li>
+              <li>Density of unit cell</li>
+              <li>Imperfections (defects)</li>
+              <li>Electrical and magnetic properties</li>
+            </ul>
+          </div>
+          <div id="ss-def" class="title" style="margin-top:1rem">Key Definitions</div>
+          <ul class="list">
+            <li><strong>Unit cell:</strong> Smallest repeating unit of a crystal lattice.</li>
+            <li><strong>Coordination number:</strong> Number of nearest neighbors of a particle.</li>
+            <li><strong>Voids:</strong> Empty spaces (tetrahedral, octahedral) in packing.</li>
+          </ul>
+          <div id="ss-theory" class="title" style="margin-top:.6rem">Theory (Simple)</div>
+          <ul class="list">
+            <li>Cubic systems: Simple (sc), Body-centered (bcc), Face-centered (fcc).</li>
+            <li>Packing efficiency: fcc (74%) > bcc (68%) > sc (52%).</li>
+            <li>Number of atoms/unit cell: sc=1, bcc=2, fcc=4.</li>
+            <li>Radius relations: sc a=2r, bcc a=4r/√3, fcc a=2√2 r.</li>
+            <li>Defects: Schottky (vacancy), Frenkel (displacement), impurity defects.</li>
+          </ul>
+          <div id="ss-formula" class="title" style="margin-top:.6rem">Important Formulas</div>
+          <div class="grid resp-2">
+            <div class="formula">Density of unit cell, ρ = z·M / (N_A · a³)</div>
+            <div class="formula">Packing efficiency = (Volume of atoms in cell / a³) × 100%</div>
+            <div class="formula">For fcc: r = a/(2√2) ; For bcc: r = √3 a/4</div>
+            <div class="formula">No. of octahedral voids = N; tetrahedral = 2N (for N spheres)</div>
+          </div>
+        </div>
+        <aside class="card" id="ss-diagram">
+          <div class="title">Crystal Lattices (SVG)</div>
+          <div class="diagram zoomable" data-zoomable="Crystal Lattices">
+            <svg viewBox="0 0 380 260" aria-label="Crystal lattice diagrams">
+              <rect x="10" y="10" width="360" height="240" rx="12" fill="#fff"/>
+              <text x="20" y="28" font-weight="700" fill="#0a3a79">Cubic Lattices</text>
+              <!-- sc -->
+              <g transform="translate(30,45)">
+                <text x="0" y="0" font-size="12" fill="#415a77">Simple cubic (sc)</text>
+                <rect x="0" y="10" width="90" height="90" fill="none" stroke="#0a6cff"/>
+                <circle cx="0" cy="10" r="6" fill="#0a6cff"/>
+                <circle cx="90" cy="10" r="6" fill="#0a6cff"/>
+                <circle cx="0" cy="100" r="6" fill="#0a6cff"/>
+                <circle cx="90" cy="100" r="6" fill="#0a6cff"/>
+                <circle cx="0" cy="55" r="6" fill="#0a6cff"/>
+                <circle cx="90" cy="55" r="6" fill="#0a6cff"/>
+                <circle cx="45" cy="10" r="6" fill="#0a6cff"/>
+                <circle cx="45" cy="100" r="6" fill="#0a6cff"/>
+              </g>
+              <!-- bcc -->
+              <g transform="translate(160,45)">
+                <text x="0" y="0" font-size="12" fill="#415a77">Body-centered (bcc)</text>
+                <rect x="0" y="10" width="90" height="90" fill="none" stroke="#00b894"/>
+                <circle cx="0" cy="10" r="6" fill="#00b894"/>
+                <circle cx="90" cy="10" r="6" fill="#00b894"/>
+                <circle cx="0" cy="100" r="6" fill="#00b894"/>
+                <circle cx="90" cy="100" r="6" fill="#00b894"/>
+                <circle cx="45" cy="55" r="7" fill="#00b894"/>
+              </g>
+              <!-- fcc -->
+              <g transform="translate(290,45)">
+                <text x="0" y="0" font-size="12" fill="#415a77">Face-centered (fcc)</text>
+                <rect x="0" y="10" width="90" height="90" fill="none" stroke="#845ef7"/>
+                <circle cx="0" cy="10" r="6" fill="#845ef7"/>
+                <circle cx="90" cy="10" r="6" fill="#845ef7"/>
+                <circle cx="0" cy="100" r="6" fill="#845ef7"/>
+                <circle cx="90" cy="100" r="6" fill="#845ef7"/>
+                <circle cx="45" cy="10" r="6" fill="#845ef7"/>
+                <circle cx="45" cy="100" r="6" fill="#845ef7"/>
+                <circle cx="0" cy="55" r="6" fill="#845ef7"/>
+                <circle cx="90" cy="55" r="6" fill="#845ef7"/>
+              </g>
+              <text x="20" y="160" font-size="12" fill="#415a77">Key: Corner atoms shared by 8 cells. Face atoms shared by 2.</text>
+              <line x1="20" y1="170" x2="360" y2="170" stroke="#e5e7eb"/>
+              <text x="20" y="190" font-weight="700" fill="#0a3a79">Packing fraction</text>
+              <rect x="20" y="200" width="300" height="12" fill="#eef6ff" stroke="#bcd8ff"/>
+              <rect x="20" y="200" width="156" height="12" fill="#bcd8ff"/><text x="326" y="210" font-size="12" fill="#415a77">sc ≈52%</text>
+              <rect x="20" y="220" width="300" height="12" fill="#ecfff8" stroke="#bbefd9"/>
+              <rect x="20" y="220" width="204" height="12" fill="#bbefd9"/><text x="326" y="230" font-size="12" fill="#2b4f62">bcc ≈68%</text>
+              <rect x="20" y="240" width="300" height="12" fill="#f4efff" stroke="#d7cbff"/>
+              <rect x="20" y="240" width="222" height="12" fill="#d7cbff"/><text x="326" y="250" font-size="12" fill="#2b2b6a">fcc ≈74%</text>
+            </svg>
+            <div class="cap">Crystal types with packing efficiency. Click to zoom.</div>
+          </div>
+          <div class="note success" id="ss-examples" style="margin-top:.8rem">
+            <strong>Real-life:</strong> NaCl is fcc; metals like Cu, Al show close packing ⇒ high density and conductivity.
+          </div>
+        </aside>
+      </div>
+
+      <div class="grid resp-2" id="ss-numericals">
+        <div class="card">
+          <div class="title">Solved Numerical</div>
+          <p><strong>Q.</strong> Copper crystallizes as fcc. Edge length a = 361 pm; M = 63.5 g/mol. Find density.</p>
+          <div class="formula">ρ = z·M / (N_A·a³), for fcc z = 4</div>
+          <ol class="list">
+            <li>Convert a = 361 pm = 3.61×10⁻⁸ cm</li>
+            <li>ρ = 4 × 63.5 g/mol ÷ [6.022×10²³ × (3.61×10⁻⁸ cm)³]</li>
+            <li>a³ = 4.70×10⁻²³ cm³; numerator = 254 g/mol</li>
+            <li>ρ ≈ (254) ÷ (6.022×10²³ × 4.70×10⁻²³) g/cm³</li>
+            <li>ρ ≈ 8.95 g/cm³</li>
+          </ol>
+          <div class="note">Write units clearly. Round off to 2 decimals.</div>
+        </div>
+        <div class="card" id="ss-tips">
+          <div class="title">Exam Notes & Tricks</div>
+          <ul class="list">
+            <li>Remember z values: sc=1, bcc=2, fcc=4.</li>
+            <li>Use correct radius relations to find a or r.</li>
+            <li>Schottky defect decreases density; Frenkel no change.</li>
+            <li>In ionic solids, metal deficiency defects cause color.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="grid resp-2" id="ss-pyq">
+        <div class="card">
+          <div class="title">Previous Year Questions</div>
+          <ul class="list">
+            <li>Explain the difference between crystalline and amorphous solids (2 marks).</li>
+            <li>Calculate the number of atoms in a fcc unit cell (1 mark).</li>
+            <li>What is Frenkel defect? Give an example (2 marks).</li>
+          </ul>
+        </div>
+        <div class="card" id="ss-practice">
+          <div class="title">Practice Questions</div>
+          <ol class="list">
+            <li>Edge length of bcc iron is 286.6 pm. Calculate density (M=55.85 g/mol).</li>
+            <li>Find % of void space in sc lattice.</li>
+            <li>Difference between tetrahedral and octahedral voids.</li>
+            <li>Explain cause of electrical conductivity in semiconductors.</li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="card" id="ss-summary">
+        <div class="title">Summary</div>
+        <ul class="list">
+          <li>fcc has highest packing; density via ρ=zM/N_A a³.</li>
+          <li>Defects change properties like color, density, conductivity.</li>
+          <li>Count voids for alloy/ionic solid problems.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- PHYSICAL CHAPTER: SOLUTIONS -->
+  <section class="page" id="physical-solutions">
+    <div class="container">
+      <div class="chapter-header">
+        <h2>Solutions</h2>
+        <div class="muted">Concentration, Raoult’s law, colligative properties, and calculations.</div>
+      </div>
+      <div class="chapter-nav">
+        <a data-scroll="#sol-intro">Intro</a><a data-scroll="#sol-syllabus">Syllabus</a>
+        <a data-scroll="#sol-def">Definitions</a><a data-scroll="#sol-formula">Formulas</a>
+        <a data-scroll="#sol-solved">Solved</a><a data-scroll="#sol-diagrams">Diagrams</a>
+        <a data-scroll="#sol-pyq">PYQs</a><a data-scroll="#sol-practice">Practice</a>
+        <a data-scroll="#sol-summary">Summary</a>
+      </div>
+
+      <div class="card" id="sol-intro">
+        <div class="title">Introduction & Syllabus</div>
+        <div id="sol-syllabus" class="highlight">
+          <ul class="list">
+            <li>Concentration terms: molarity, molality, mole fraction</li>
+            <li>Raoult’s law, Henry’s law</li>
+            <li>Colligative properties: ΔT_b, ΔT_f, π, ΔP</li>
+            <li>Abnormal molar mass (van’t Hoff factor i)</li>
+          </ul>
+        </div>
+        <div id="sol-def" class="title" style="margin-top:.6rem">Definitions</div>
+        <ul class="list">
+          <li><strong>Molarity (M):</strong> moles of solute per liter of solution.</li>
+          <li><strong>Molality (m):</strong> moles of solute per kg of solvent.</li>
+          <li><strong>Mole fraction (χ):</strong> moles of component / total moles.</li>
+        </ul>
+        <div id="sol-formula" class="title" style="margin-top:.6rem">Formulas</div>
+        <div class="grid resp-2">
+          <div class="formula">ΔP = X_solute · P°_solvent (for ideal dilute solutions)</div>
+          <div class="formula">ΔT_b = K_b·m·i ; ΔT_f = K_f·m·i</div>
+          <div class="formula">π = i·M·R·T (osmotic pressure)</div>
+          <div class="formula">i = observed colligative / calculated colligative</div>
+        </div>
+      </div>
+
+      <div class="grid resp-2" id="sol-solved">
+        <div class="card">
+          <div class="title">Solved Example</div>
+          <p><strong>Q.</strong> 18 g glucose in 100 g water. K_f = 1.86 K kg mol⁻¹. Find ΔT_f.</p>
+          <ol class="list">
+            <li>moles glucose = 18/180 = 0.1 mol</li>
+            <li>molality m = 0.1 / 0.1 kg = 1 m</li>
+            <li>ΔT_f = K_f · m · i = 1.86 × 1 × 1 = 1.86 K</li>
+          </ol>
+        </div>
+        <div class="card" id="sol-diagrams">
+          <div class="title">Vapor Pressure Lowering (SVG)</div>
+          <div class="diagram zoomable" data-zoomable="Vapor Pressure">
+            <svg viewBox="0 0 380 220" aria-label="Raoult's law diagram">
+              <text x="14" y="20" font-weight="700" fill="#0a3a79">Raoult’s Law</text>
+              <line x1="40" y1="190" x2="360" y2="190" stroke="#334155"/>
+              <line x1="40" y1="190" x2="40" y2="40" stroke="#334155"/>
+              <text x="8" y="50" fill="#415a77" font-size="12">P</text>
+              <text x="350" y="208" fill="#415a77" font-size="12">x_B</text>
+              <polyline points="40,90 200,140 360,190" fill="none" stroke="#0a6cff" stroke-width="2"/>
+              <polyline points="40,70 200,120 360,170" fill="none" stroke="#00b894" stroke-width="2" stroke-dasharray="4 4"/>
+              <text x="210" y="115" fill="#0a6cff" font-size="12">P°_A</text>
+              <text x="220" y="155" fill="#00b894" font-size="12">P_A = X_A P°_A</text>
+            </svg>
+            <div class="cap">Lowering of vapor pressure with solute mole fraction.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid resp-2" id="sol-pyq">
+        <div class="card">
+          <div class="title">PYQs</div>
+          <ul class="list">
+            <li>Define isotonic solutions. How is π used to find molar mass?</li>
+            <li>Differentiate ideal vs non-ideal solutions.</li>
+          </ul>
+        </div>
+        <div class="card" id="sol-practice">
+          <div class="title">Practice</div>
+          <ol class="list">
+            <li>0.5 g polymer gives π = 2.46 atm in 100 mL at 300 K. Find M (i=1).</li>
+            <li>Calculate i for 0.1 m NaCl if α=80% dissociation (assume NaCl→Na⁺+Cl⁻).</li>
+            <li>Find ΔT_b for 0.2 m urea, K_b=0.52 K kg mol⁻¹.</li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="card" id="sol-summary">
+        <div class="title">Summary</div>
+        <ul class="list">
+          <li>Use correct concentration unit for given data.</li>
+          <li>Colligative properties depend on number of particles, not identity.</li>
+          <li>Account for association/dissociation via i.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- PHYSICAL CHAPTER: ELECTROCHEMISTRY -->
+  <section class="page" id="physical-electrochemistry">
+    <div class="container">
+      <div class="chapter-header">
+        <h2>Electrochemistry</h2>
+        <div class="muted">Galvanic cells, EMF, Nernst equation, conductance, and batteries.</div>
+      </div>
+      <div class="chapter-nav">
+        <a data-scroll="#ec-intro">Intro</a><a data-scroll="#ec-formula">Formulas</a><a data-scroll="#ec-solved">Solved</a><a data-scroll="#ec-diagram">Diagrams</a><a data-scroll="#ec-pyq">PYQs</a><a data-scroll="#ec-practice">Practice</a><a data-scroll="#ec-summary">Summary</a>
+      </div>
+      <div class="two-col" id="ec-intro">
+        <div class="card">
+          <div class="title">Key Points</div>
+          <ul class="list">
+            <li>Redox reactions produce electricity in galvanic cells.</li>
+            <li>EMF depends on concentration and temperature.</li>
+            <li>Conductance: specific, molar, equivalent; Kohlrausch law.</li>
+          </ul>
+          <div id="ec-formula" class="grid resp-2" style="margin-top:.6rem">
+            <div class="formula">E_cell = E°_cell − (0.0591/n) log Q</div>
+            <div class="formula">ΔG° = −n F E°_cell</div>
+            <div class="formula">Λ_m = κ × 1000 / c</div>
+            <div class="formula">K_sp = [Mⁿ⁺][Xⁿ⁻] ; solubility via conductance</div>
+          </div>
+        </div>
+        <aside class="card" id="ec-diagram">
+          <div class="title">Electrochemical Cell (SVG)</div>
+          <div class="diagram zoomable" data-zoomable="Galvanic Cell">
+            <svg viewBox="0 0 420 260" aria-label="Galvanic cell diagram">
+              <text x="16" y="24" font-weight="700" fill="#0a3a79">Zn | Zn²⁺ || Cu²⁺ | Cu</text>
+              <!-- Beakers -->
+              <rect x="30" y="50" width="140" height="150" rx="10" fill="#eef6ff" stroke="#bcd8ff"/>
+              <rect x="250" y="50" width="140" height="150" rx="10" fill="#ecfff8" stroke="#bbefd9"/>
+              <!-- Electrodes -->
+              <rect x="90" y="40" width="8" height="120" fill="#6b7280"/><text x="70" y="38" font-size="12">Zn</text>
+              <rect x="310" y="40" width="8" height="120" fill="#9ca3af"/><text x="298" y="38" font-size="12">Cu</text>
+              <!-- Salt bridge -->
+              <path d="M170 90 C200 60, 220 60, 250 90" fill="none" stroke="#845ef7" stroke-width="6"/>
+              <text x="190" y="55" font-size="12" fill="#845ef7">Salt Bridge</text>
+              <!-- electron flow -->
+              <line x1="94" y1="30" x2="314" y2="30" stroke="#0a6cff" stroke-width="3" marker-end="url(#arrow)"/>
+              <text x="180" y="22" font-size="12" fill="#0a6cff">e⁻ flow</text>
+              <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="5" refY="3" orient="auto"><path d="M0,0 L0,6 L6,3 z" fill="#0a6cff"/></marker></defs>
+              <!-- ions -->
+              <text x="60" y="120" fill="#415a77">Zn → Zn²⁺ + 2e⁻</text>
+              <text x="280" y="120" fill="#2b4f62">Cu²⁺ + 2e⁻ → Cu</text>
+            </svg>
+            <div class="cap">Anode: Zn (oxidation). Cathode: Cu (reduction). Electrons flow anode→cathode.</div>
+          </div>
+        </aside>
+      </div>
+
+      <div class="grid resp-2" id="ec-solved">
+        <div class="card">
+          <div class="title">Solved Example</div>
+          <p><strong>Q.</strong> For Zn/Cu cell at 298 K, [Zn²⁺]=0.1 M, [Cu²⁺]=1 M. E°=1.10 V. Find E.</p>
+          <div class="formula">E = E° − (0.0591/2) log ([Zn²⁺]/[Cu²⁺])</div>
+          <ol class="list">
+            <li>n = 2; Q = [Zn²⁺]/[Cu²⁺] = 0.1/1 = 0.1</li>
+            <li>E = 1.10 − 0.02955 × log(0.1)</li>
+            <li>log(0.1) = −1 ⇒ E = 1.10 − 0.02955 × (−1) = 1.1296 V ≈ 1.13 V</li>
+          </ol>
+        </div>
+        <div class="card" id="ec-pyq">
+          <div class="title">PYQs</div>
+          <ul class="list">
+            <li>Write Nernst equation for MnO₄⁻/Mn²⁺ in acidic medium.</li>
+            <li>Define specific and molar conductance. How do they vary with dilution?</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="grid resp-2" id="ec-practice">
+        <div class="card">
+          <div class="title">Practice</div>
+          <ol class="list">
+            <li>Calculate E for cell Fe²⁺/Fe || Ag⁺/Ag given concentrations.</li>
+            <li>Using Kohlrausch law, find Λ°(NaCl) from Λ°(Na⁺) and Λ°(Cl⁻).</li>
+            <li>Compute ΔG° for a cell with E° = 1.5 V and n=2.</li>
+          </ol>
+        </div>
+        <div class="card" id="ec-summary">
+          <div class="title">Summary</div>
+          <ul class="list">
+            <li>E decreases when product concentration increases.</li>
+            <li>Conductance increases with ion concentration; Λ_m increases with dilution.</li>
+            <li>Use correct n (electrons) in equations.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PHYSICAL CHAPTER: CHEMICAL KINETICS -->
+  <section class="page" id="physical-kinetics">
+    <div class="container">
+      <div class="chapter-header">
+        <h2>Chemical Kinetics</h2>
+        <div class="muted">Rate, order, molecularity, half-life, Arrhenius equation.</div>
+      </div>
+      <div class="chapter-nav">
+        <a data-scroll="#ck-intro">Intro</a><a data-scroll="#ck-formula">Formulas</a><a data-scroll="#ck-diagram">Graphs</a><a data-scroll="#ck-solved">Solved</a><a data-scroll="#ck-pyq">PYQs</a><a data-scroll="#ck-practice">Practice</a><a data-scroll="#ck-summary">Summary</a>
+      </div>
+
+      <div class="card" id="ck-intro">
+        <div class="title">Key Points</div>
+        <ul class="list">
+          <li>Rate = change in concentration per unit time.</li>
+          <li>Order is experimental; molecularity is theoretical (elementary step).</li>
+          <li>First order: t½ = 0.693/k (independent of initial conc.).</li>
+        </ul>
+        <div id="ck-formula" class="grid resp-2" style="margin-top:.6rem">
+          <div class="formula">Rate = −d[A]/dt = k[A]^n</div>
+          <div class="formula">For 1st order: k = (2.303/t) log (a/(a−x))</div>
+          <div class="formula">Arrhenius: k = A e^(−E_a/RT)</div>
+          <div class="formula">Slope of ln k vs 1/T = −E_a/R</div>
+        </div>
+      </div>
+
+      <div class="grid resp-2" id="ck-diagram">
+        <div class="card">
+          <div class="title">Rate Graphs (SVG)</div>
+          <div class="diagram zoomable" data-zoomable="Kinetics Graphs">
+            <svg viewBox="0 0 380 220" aria-label="Kinetics graphs">
+              <text x="12" y="18" font-weight="700" fill="#0a3a79">Concentration vs Time</text>
+              <line x1="40" y1="190" x2="360" y2="190" stroke="#334155"/>
+              <line x1="40" y1="190" x2="40" y2="40" stroke="#334155"/>
+              <polyline points="40,70 90,95 140,120 190,140 240,158 290,171 340,180" fill="none" stroke="#0a6cff" stroke-width="2"/>
+              <text x="250" y="70" fill="#0a6cff" font-size="12">[A] (1st order)</text>
+              <text x="10" y="50" fill="#415a77" font-size="12">[A]</text><text x="350" y="210" fill="#415a77" font-size="12">t</text>
+              <line x1="200" y1="40" x2="360" y2="100" stroke="#00b894" stroke-width="2"/>
+              <text x="220" y="52" fill="#00b894" font-size="12">ln k vs 1/T</text>
+            </svg>
+            <div class="cap">Decreasing [A] with time; Arrhenius plot gives E_a.</div>
+          </div>
+        </div>
+        <div class="card" id="ck-solved">
+          <div class="title">Solved Example</div>
+          <p><strong>Q.</strong> A 1st order reaction has k = 0.693 min⁻¹. Find t½ and time for 80% completion.</p>
+          <ol class="list">
+            <li>t½ = 0.693/k = 1 min</li>
+            <li>For 80% completion, 20% remains ⇒ x/a = 0.8</li>
+            <li>k = (2.303/t) log(a/(a−x)) = (2.303/t) log(1/0.2) = (2.303/t) log 5</li>
+            <li>t = 2.303 log 5 / k ≈ 2.303 × 0.699 / 0.693 ≈ 2.32 min</li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="grid resp-2" id="ck-pyq">
+        <div class="card"><div class="title">PYQs</div>
+          <ul class="list">
+            <li>Define order and molecularity. Can they be equal?</li>
+            <li>Half-life for zero order depends on initial concentration. Explain.</li>
+          </ul>
+        </div>
+        <div class="card" id="ck-practice"><div class="title">Practice</div>
+          <ol class="list">
+            <li>For 1st order reaction, 75% complete in 2 hr. Find k.</li>
+            <li>Activation energy from slope of ln k vs 1/T = −5000 K. Find E_a (R=8.314 J/mol·K).</li>
+          </ol>
+        </div>
+      </div>
+      <div class="card" id="ck-summary">
+        <div class="title">Summary</div>
+        <ul class="list">
+          <li>Use correct integrated rate law for given order.</li>
+          <li>Arrhenius plot gives E_a from slope.</li>
+          <li>Half-life helps identify reaction order quickly.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- PHYSICAL CHAPTER: SURFACE CHEMISTRY -->
+  <section class="page" id="physical-surface">
+    <div class="container">
+      <div class="chapter-header">
+        <h2>Surface Chemistry</h2>
+        <div class="muted">Adsorption, catalysis, colloids, emulsions; Freundlich and Langmuir.</div>
+      </div>
+      <div class="chapter-nav">
+        <a data-scroll="#sc-intro">Intro</a><a data-scroll="#sc-formula">Formulas</a><a data-scroll="#sc-diagram">Adsorption</a><a data-scroll="#sc-pyq">PYQs</a><a data-scroll="#sc-practice">Practice</a><a data-scroll="#sc-summary">Summary</a>
+      </div>
+      <div class="grid resp-2" id="sc-intro">
+        <div class="card">
+          <div class="title">Key Points</div>
+          <ul class="list">
+            <li>Physical vs chemical adsorption (physisorption vs chemisorption).</li>
+            <li>Freundlich isotherm: x/m = k p^(1/n).</li>
+            <li>Colloids: Tyndall effect, Brownian motion, coagulation.</li>
+          </ul>
+          <div id="sc-formula" class="grid resp-2" style="margin-top:.6rem">
+            <div class="formula">log(x/m) = log k + (1/n) log p</div>
+            <div class="formula">Langmuir: θ = (Kp)/(1+Kp)</div>
+            <div class="formula">Protection value and gold number (colloids)</div>
+          </div>
+        </div>
+        <div class="card" id="sc-diagram">
+          <div class="title">Adsorption Curve (SVG)</div>
+          <div class="diagram zoomable" data-zoomable="Adsorption Isotherm">
+            <svg viewBox="0 0 380 220" aria-label="Adsorption isotherm">
+              <text x="16" y="20" font-weight="700" fill="#0a3a79">Freundlich Isotherm</text>
+              <line x1="40" y1="190" x2="360" y2="190" stroke="#334155"/>
+              <line x1="40" y1="190" x2="40" y2="40" stroke="#334155"/>
+              <text x="10" y="50" font-size="12" fill="#415a77">x/m</text><text x="350" y="210" font-size="12" fill="#415a77">p</text>
+              <path d="M40 170 C 140 130, 220 90, 360 70" fill="none" stroke="#0a6cff" stroke-width="2"/>
+              <text x="240" y="85" fill="#0a6cff" font-size="12">x/m ∝ p^(1/n)</text>
+            </svg>
+            <div class="cap">x/m increases with pressure but levels off.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid resp-2" id="sc-pyq">
+        <div class="card">
+          <div class="title">PYQs</div>
+          <ul class="list">
+            <li>State Tyndall effect with a diagram.</li>
+            <li>Difference between physisorption and chemisorption.</li>
+          </ul>
+        </div>
+        <div class="card" id="sc-practice">
+          <div class="title">Practice</div>
+          <ol class="list">
+            <li>Plot log(x/m) vs log p and determine 1/n and k from slope/intercept.</li>
+            <li>Explain role of promoters and poisons in catalysis.</li>
+          </ol>
+        </div>
+      </div>
+      <div class="card" id="sc-summary">
+        <div class="title">Summary</div>
+        <ul class="list">
+          <li>Adsorption is surface phenomenon; depends on T and p.</li>
+          <li>Colloids are intermediate-sized particles showing Tyndall effect.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- INORGANIC CHAPTER: ISOLATION OF ELEMENTS -->
+  <section class="page" id="inorganic-isolation">
+    <div class="container">
+      <div class="chapter-header">
+        <h2>Isolation of Elements (Metallurgy)</h2>
+        <div class="muted">Concentration, reduction, refining; blast furnace; electrolytic methods.</div>
+      </div>
+      <div class="chapter-nav">
+        <a data-scroll="#met-intro">Intro</a><a data-scroll="#met-steps">Steps</a><a data-scroll="#met-diagram">Blast Furnace</a><a data-scroll="#met-props">Properties</a><a data-scroll="#met-pyq">PYQs</a><a data-scroll="#met-summary">Summary</a>
+      </div>
+      <div class="grid resp-2" id="met-intro">
+        <div class="card">
+          <div class="title">Introduction & Steps</div>
+          <ul class="list" id="met-steps">
+            <li>Concentration of ore (gravity, magnetic, froth flotation).</li>
+            <li>Roasting/Calcination.</li>
+            <li>Reduction (Coke/CO/electrolysis).</li>
+            <li>Refining (electrolytic, zone, vapor phase).</li>
+          </ul>
+          <div class="highlight">
+            <strong>Reactions:</strong>
+            <ul class="list">
+              <li>Fe₂O₃ + 3CO → 2Fe + 3CO₂</li>
+              <li>ZnO + C → Zn + CO</li>
+            </ul>
+          </div>
+        </div>
+        <div class="card" id="met-diagram">
+          <div class="title">Blast Furnace (SVG)</div>
+          <div class="diagram zoomable" data-zoomable="Blast Furnace">
+            <svg viewBox="0 0 420 260" aria-label="Blast furnace diagram">
+              <text x="16" y="20" font-weight="700" fill="#0a3a79">Blast Furnace</text>
+              <polygon points="140,40 280,40 320,230 100,230" fill="#f8fafc" stroke="#94a3b8"/>
+              <rect x="160" y="60" width="100" height="20" fill="#d1fae5"/><text x="170" y="75" font-size="12">Iron Ore + Coke + Flux</text>
+              <rect x="150" y="120" width="120" height="20" fill="#fee2e2"/><text x="158" y="135" font-size="12">CO reduces Fe₂O₃</text>
+              <rect x="140" y="180" width="140" height="20" fill="#e0e7ff"/><text x="160" y="195" font-size="12">Slag (CaSiO₃)</text>
+              <rect x="200" y="220" width="20" height="30" fill="#9ca3af"/><text x="226" y="236" font-size="12">Pig iron</text>
+              <line x1="70" y1="210" x2="100" y2="210" stroke="#ef4444" marker-end="url(#arr1)"/>
+              <text x="12" y="214" font-size="12" fill="#ef4444">Hot air</text>
+              <defs><marker id="arr1" markerWidth="8" markerHeight="8" refX="5" refY="3" orient="auto"><path d="M0,0 L0,6 L6,3 z" fill="#ef4444"/></marker></defs>
+            </svg>
+            <div class="cap">Zones: charging, reduction, slag formation, molten iron at bottom.</div>
+          </div>
+        </div>
+      </div>
+      <div class="grid resp-2" id="met-props">
+        <div class="card">
+          <div class="title">Properties and Refining</div>
+          <ul class="list">
+            <li>Electrolytic refining: impure Cu as anode; pure Cu at cathode.</li>
+            <li>Zone refining for semiconductors (Si, Ge).</li>
+            <li>Vapor-phase refining (Mond for Ni, van Arkel for Ti, Zr).</li>
+          </ul>
+        </div>
+        <div class="card" id="met-pyq">
+          <div class="title">PYQs</div>
+          <ul class="list">
+            <li>Write reactions for reduction of iron in blast furnace.</li>
+            <li>Explain froth flotation with collectors and frothers.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="card" id="met-summary">
+        <div class="title">Summary</div>
+        <ul class="list">
+          <li>Choose method based on ore type and metal reactivity.</li>
+          <li>Flux removes gangue as slag.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- INORGANIC CHAPTER: P-BLOCK -->
+  <section class="page" id="inorganic-p-block">
+    <div class="container">
+      <div class="chapter-header">
+        <h2>p-Block Elements (Groups 15–18)</h2>
+        <div class="muted">Properties, important compounds, reactions, anomalies, and trends.</div>
+      </div>
+      <div class="chapter-nav">
+        <a data-scroll="#pb-intro">Intro</a><a data-scroll="#pb-trends">Trends</a><a data-scroll="#pb-compounds">Compounds</a><a data-scroll="#pb-structures">Structures</a><a data-scroll="#pb-pyq">PYQs</a><a data-scroll="#pb-summary">Summary</a>
+      </div>
+
+      <div class="grid resp-2" id="pb-intro">
+        <div class="card">
+          <div class="title">Key Trends</div>
+          <ul class="list">
+            <li>Down the group: size ↑, electronegativity ↓, metallic character ↑.</li>
+            <li>Inert pair effect: stability of +1/+2 in heavier elements (Tl, Pb, Bi).</li>
+          </ul>
+          <div id="pb-trends" class="grid resp-2" style="margin-top:.6rem">
+            <div class="formula">Acidic oxides: increase left→right; decrease down group.</div>
+            <div class="formula">Hydrides: stability and basicity decrease down group 15.</div>
+          </div>
+        </div>
+        <div class="card" id="pb-compounds">
+          <div class="title">Important Compounds</div>
+          <ul class="list">
+            <li>NH₃: basic; forms complexes; H-bonding.</li>
+            <li>HNO₃: strong oxidizing agent.</li>
+            <li>H₂SO₄: dehydrating; non-volatile acid.</li>
+            <li>PCl₃ vs PCl₅: hypervalency in PCl₅.</li>
+            <li>O₃: allotrope; strong oxidant.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="grid resp-2" id="pb-structures">
+        <div class="card">
+          <div class="title">Molecular Structures (SVG)</div>
+          <div class="diagram zoomable" data-zoomable="p-Block Structures">
+            <svg viewBox="0 0 420 220" aria-label="p-block structures">
+              <text x="16" y="20" font-weight="700" fill="#0a3a79">Structures: NH₃, BF₃, SO₂</text>
+              <!-- NH3 pyramidal -->
+              <g transform="translate(40,40)">
+                <circle cx="40" cy="40" r="12" fill="#0a6cff"/><text x="34" y="44" fill="#fff" font-size="10">N</text>
+                <circle cx="10" cy="80" r="10" fill="#bbdefb"/><text x="6" y="84" font-size="9">H</text>
+                <circle cx="70" cy="80" r="10" fill="#bbdefb"/><text x="66" y="84" font-size="9">H</text>
+                <circle cx="40" cy="10" r="10" fill="#bbdefb"/><text x="36" y="14" font-size="9">H</text>
+                <line x1="40" y1="40" x2="10" y2="80" stroke="#0a6cff"/>
+                <line x1="40" y1="40" x2="70" y2="80" stroke="#0a6cff"/>
+                <line x1="40" y1="40" x2="40" y2="10" stroke="#0a6cff"/>
+                <text x="10" y="100" font-size="12" fill="#415a77">NH₃: trigonal pyramidal</text>
+              </g>
+              <!-- BF3 planar -->
+              <g transform="translate(180,40)">
+                <circle cx="40" cy="40" r="12" fill="#00b894"/><text x="36" y="44" fill="#fff" font-size="10">B</text>
+                <circle cx="10" cy="40" r="10" fill="#d1fae5"/><text x="6" y="44" font-size="9">F</text>
+                <circle cx="70" cy="10" r="10" fill="#d1fae5"/><text x="66" y="14" font-size="9">F</text>
+                <circle cx="70" cy="70" r="10" fill="#d1fae5"/><text x="66" y="74" font-size="9">F</text>
+                <line x1="40" y1="40" x2="10" y2="40" stroke="#00b894"/>
+                <line x1="40" y1="40" x2="70" y2="10" stroke="#00b894"/>
+                <line x1="40" y1="40" x2="70" y2="70" stroke="#00b894"/>
+                <text x="0" y="100" font-size="12" fill="#2b4f62">BF₃: trigonal planar</text>
+              </g>
+              <!-- SO2 bent -->
+              <g transform="translate(310,40)">
+                <circle cx="40" cy="40" r="12" fill="#ef4444"/><text x="36" y="44" fill="#fff" font-size="10">S</text>
+                <circle cx="10" cy="40" r="10" fill="#fee2e2"/><text x="6" y="44" font-size="9">O</text>
+                <circle cx="70" cy="40" r="10" fill="#fee2e2"/><text x="66" y="44" font-size="9">O</text>
+                <path d="M35 40 h-20" stroke="#ef4444" stroke-width="2"/>
+                <path d="M45 40 h20" stroke="#ef4444" stroke-width="2"/>
+                <text x="-2" y="100" font-size="12" fill="#7f1d1d">SO₂: bent</text>
+              </g>
+            </svg>
+            <div class="cap">Common structures with shapes and hybridization.</div>
+          </div>
+        </div>
+        <div class="card" id="pb-pyq">
+          <div class="title">PYQs</div>
+          <ul class="list">
+            <li>Why is N unable to form dπ–pπ bond but P can?</li>
+            <li>Explain anomalous properties of F compared to other halogens.</li>
+          </ul>
+          <div class="note">Mnemonic: HOFBrINCl (Hooked on F Br In Cl) for halogen order.</div>
+        </div>
+      </div>
+
+      <div class="card" id="pb-summary">
+        <div class="title">Summary</div>
+        <ul class="list">
+          <li>Remember shapes and hybridization for common molecules.</li>
+          <li>Inert pair effect explains lower oxidation states in heavier p-block.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- INORGANIC CHAPTER: d/f-BLOCK -->
+  <section class="page" id="inorganic-df-block">
+    <div class="container">
+      <div class="chapter-header">
+        <h2>d- and f-Block Elements</h2>
+        <div class="muted">Transition metals: color, magnetism, variable oxidation states; lanthanoid contraction.</div>
+      </div>
+      <div class="chapter-nav">
+        <a data-scroll="#df-intro">Intro</a><a data-scroll="#df-trends">Trends</a><a data-scroll="#df-props">Properties</a><a data-scroll="#df-pyq">PYQs</a><a data-scroll="#df-summary">Summary</a>
+      </div>
+      <div class="grid resp-2" id="df-intro">
+        <div class="card">
+          <div class="title">Key Trends</div>
+          <ul class="list">
+            <li>Variable oxidation states due to (n−1)d and ns participation.</li>
+            <li>Colored compounds due to d–d transitions.</li>
+            <li>Magnetism: paramagnetic if unpaired electrons present.</li>
+            <li>Lanthanoid contraction → similar size of 4d and 5d elements.</li>
+          </ul>
+        </div>
+        <div class="card" id="df-props">
+          <div class="title">Properties</div>
+          <ul class="list">
+            <li>Catalytic behavior (V₂O₅ in Contact process).</li>
+            <li>Formation of complex compounds (coordinate bonds).</li>
+            <li>High melting points and densities.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="grid resp-2" id="df-trends">
+        <div class="card">
+          <div class="title">Oxidation States Table</div>
+          <table class="table">
+            <thead><tr><th>Element</th><th>Common OS</th><th>Color</th></tr></thead>
+            <tbody>
+              <tr><td>Mn</td><td>+2, +4, +7</td><td>MnO₄⁻: purple</td></tr>
+              <tr><td>Cr</td><td>+3, +6</td><td>Cr₂O₇²⁻: orange</td></tr>
+              <tr><td>Fe</td><td>+2, +3</td><td>Fe³⁺: yellow/brown</td></tr>
+              <tr><td>Cu</td><td>+1, +2</td><td>Cu²⁺: blue</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="card" id="df-pyq">
+          <div class="title">PYQs</div>
+          <ul class="list">
+            <li>Explain why Zn is not a transition metal but Zn²⁺ is colorless.</li>
+            <li>State and explain lanthanoid contraction effects.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="card" id="df-summary">
+        <div class="title">Summary</div>
+        <ul class="list">
+          <li>Color and magnetism depend on unpaired d electrons.</li>
+          <li>Lanthanoid contraction affects size and separation.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- INORGANIC CHAPTER: COORDINATION COMPOUNDS -->
+  <section class="page" id="inorganic-coordination">
+    <div class="container">
+      <div class="chapter-header">
+        <h2>Coordination Compounds</h2>
+        <div class="muted">Nomenclature, isomerism, bonding (VBT, CFT), hybridization, magnetic properties.</div>
+      </div>
+      <div class="chapter-nav">
+        <a data-scroll="#cc-intro">Intro</a><a data-scroll="#cc-def">Definitions</a><a data-scroll="#cc-isomer">Isomerism</a><a data-scroll="#cc-cft">CFT</a><a data-scroll="#cc-pyq">PYQs</a><a data-scroll="#cc-summary">Summary</a>
+      </div>
+
+      <div class="grid resp-2" id="cc-intro">
+        <div class="card">
+          <div class="title">Definitions</div>
+          <ul class="list" id="cc-def">
+            <li><strong>Coordination number:</strong> number of ligand donor atoms bonded to metal.</li>
+            <li><strong>Ligands:</strong> mono-/bi-/polydentate; chelating (EDTA⁴⁻).</li>
+            <li><strong>Coordination entity:</strong> [Co(NH₃)₆]Cl₃, where bracketed part is complex ion.</li>
+          </ul>
+          <div id="cc-isomer" class="highlight">
+            <strong>Isomerism:</strong> ionization, linkage, coordination, hydrate; geometrical and optical in complexes.
+          </div>
+        </div>
+        <div class="card" id="cc-cft">
+          <div class="title">Crystal Field Theory (SVG)</div>
+          <div class="diagram zoomable" data-zoomable="CFT Splitting">
+            <svg viewBox="0 0 420 240" aria-label="Octahedral splitting diagram">
+              <text x="16" y="20" font-weight="700" fill="#0a3a79">Octahedral CFT: Δ₀ splitting</text>
+              <line x1="60" y1="60" x2="140" y2="60" stroke="#0a6cff" stroke-width="3"/>
+              <text x="70" y="50" font-size="12" fill="#0a6cff">d (fivefold)</text>
+              <path d="M100 60 C 160 90, 160 140, 100 170" fill="none" stroke="#94a3b8" stroke-dasharray="4 4"/>
+              <line x1="240" y1="40" x2="320" y2="40" stroke="#ef4444" stroke-width="3"/>
+              <text x="325" y="42" font-size="12" fill="#ef4444">e_g</text>
+              <line x1="240" y1="90" x2="320" y2="90" stroke="#00b894" stroke-width="3"/>
+              <line x1="240" y1="110" x2="320" y2="110" stroke="#00b894" stroke-width="3"/>
+              <text x="325" y="105" font-size="12" fill="#00b894">t₂g</text>
+              <text x="200" y="70" font-size="12" fill="#415a77">Δ₀</text>
+              <!-- ligand approach axes -->
+              <g opacity=".6">
+                <circle cx="360" cy="160" r="20" fill="#eef6ff" stroke="#bcd8ff"/>
+                <line x1="360" y1="140" x2="360" y2="120" stroke="#0a6cff"/>
+                <line x1="360" y1="180" x2="360" y2="200" stroke="#0a6cff"/>
+                <line x1="340" y1="160" x2="320" y2="160" stroke="#0a6cff"/>
+                <line x1="380" y1="160" x2="400" y2="160" stroke="#0a6cff"/>
+                <text x="330" y="210" font-size="12" fill="#415a77">Octahedral: ligands on axes</text>
+              </g>
+            </svg>
+            <div class="cap">Strong field ligands → low spin; weak field → high spin (Δ, pairing).</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid resp-2" id="cc-pyq">
+        <div class="card">
+          <div class="title">PYQs</div>
+          <ul class="list">
+            <li>Write IUPAC name of [Co(NH₃)₄Cl₂]Cl.</li>
+            <li>Predict magnetic property of [Fe(CN)₆]⁴⁻ vs [FeF₆]³⁻.</li>
+          </ul>
+        </div>
+        <div class="card" id="cc-summary">
+          <div class="title">Summary</div>
+          <ul class="list">
+            <li>Use spectrochemical series to predict spin state.</li>
+            <li>Check denticity and geometry for isomerism.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ORGANIC CHAPTER: HALOALKANES & HALOARENES -->
+  <section class="page" id="organic-halo">
+    <div class="container">
+      <div class="chapter-header">
+        <h2>Haloalkanes & Haloarenes</h2>
+        <div class="muted">SN1, SN2, E1, E2; reactivity order; preparation and uses.</div>
+      </div>
+      <div class="chapter-nav">
+        <a data-scroll="#ha-intro">Intro</a><a data-scroll="#ha-def">Definitions</a><a data-scroll="#ha-mech">Mechanisms</a><a data-scroll="#ha-named">Named Rxns</a><a data-scroll="#ha-pyq">PYQs</a><a data-scroll="#ha-practice">Practice</a><a data-scroll="#ha-summary">Summary</a>
+      </div>
+
+      <div class="grid resp-2" id="ha-intro">
+        <div class="card">
+          <div class="title">Intro & Syllabus</div>
+          <ul class="list">
+            <li>Preparation: from alcohols, alkenes, halogenation.</li>
+            <li>Reactivity: RX > RCl > RBr > RI (for some reactions depends on bond strength/polarity).</li>
+            <li>Nucleophilic substitution and elimination.</li>
+          </ul>
+          <div id="ha-def" class="highlight">
+            <strong>Definitions:</strong> Substrate, nucleophile, leaving group, rearrangement, carbocation stability.
+          </div>
+        </div>
+        <div class="card" id="ha-mech">
+          <div class="title">Mechanisms (SVG)</div>
+          <div class="diagram zoomable" data-zoomable="SN1 and SN2">
+            <svg viewBox="0 0 420 260" aria-label="SN1 and SN2 mechanisms">
+              <text x="16" y="20" font-weight="700" fill="#0a3a79">SN1 vs SN2</text>
+              <!-- SN2 -->
+              <g transform="translate(20,40)">
+                <text x="0" y="0" font-weight="700" fill="#0a3a79">SN2 (backside, one-step)</text>
+                <circle cx="50" cy="50" r="18" fill="#e0f2fe"/><text x="44" y="54" font-size="10">C</text>
+                <circle cx="80" cy="50" r="10" fill="#fee2e2"/><text x="76" y="54" font-size="9">X</text>
+                <circle cx="20" cy="50" r="10" fill="#d1fae5"/><text x="16" y="54" font-size="9">Nu⁻</text>
+                <line x1="30" y1="50" x2="36" y2="50" stroke="#00b894" stroke-width="2"/>
+                <line x1="62" y1="50" x2="70" y2="50" stroke="#ef4444" stroke-width="2"/>
+                <path d="M20 70 C 30 90, 60 90, 80 70" fill="none" stroke="#94a3b8" stroke-dasharray="4 4"/>
+                <text x="0" y="98" font-size="12" fill="#415a77">Inversion at C (Walden)</text>
+              </g>
+              <!-- SN1 -->
+              <g transform="translate(220,40)">
+                <text x="0" y="0" font-weight="700" fill="#0a3a79">SN1 (carbocation)</text>
+                <circle cx="40" cy="40" r="18" fill="#e0f2fe"/><text x="34" y="44" font-size="10">C</text>
+                <circle cx="70" cy="40" r="10" fill="#fee2e2"/><text x="66" y="44" font-size="9">X</text>
+                <line x1="58" y1="40" x2="65" y2="40" stroke="#ef4444" stroke-width="2"/>
+                <text x="5" y="74" font-size="12" fill="#ef4444">C⁺ forms</text>
+                <circle cx="40" cy="110" r="16" fill="#fde68a"/><text x="35" y="114" font-size="10">C⁺</text>
+                <circle cx="12" cy="110" r="10" fill="#d1fae5"/><text x="8" y="114" font-size="9">Nu</text>
+                <line x1="22" y1="110" x2="30" y2="110" stroke="#00b894" stroke-width="2"/>
+                <text x="0" y="140" font-size="12" fill="#415a77">Racemization possible</text>
+              </g>
+            </svg>
+            <div class="cap">SN2: one step, inversion, strong Nu, methyl/1°. SN1: two step, carbocation, 3° favored.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid resp-2" id="ha-named">
+        <div class="card">
+          <div class="title">Named Reactions</div>
+          <ul class="list">
+            <li>Finkelstein: R–Cl + NaI (acetone) → R–I + NaCl</li>
+            <li>Wurtz: 2 R–X + Na → R–R + 2 NaX</li>
+            <li>Sandmeyer: Ar–N₂⁺ + CuX → Ar–X</li>
+          </ul>
+        </div>
+        <div class="card" id="ha-pyq">
+          <div class="title">PYQs</div>
+          <ul class="list">
+            <li>Order of reactivity towards SN2: CH₃Br > 1° > 2° > 3°.</li>
+            <li>Why does vinyl chloride not undergo SN1/SN2 easily?</li>
+          </ul>
+        </div>
+      </div>
+      <div class="grid resp-2" id="ha-practice">
+        <div class="card"><div class="title">Practice</div>
+          <ol class="list">
+            <li>Predict product: (CH₃)₃CBr + H₂O (SN1).</li>
+            <li>Arrange in order for SN1: 1°, 2°, 3° benzylic.</li>
+            <li>Explain effect of polar protic solvents on SN1/SN2.</li>
+          </ol>
+        </div>
+        <div class="card" id="ha-summary"><div class="title">Summary</div>
+          <ul class="list">
+            <li>Mechanism depends on substrate, nucleophile, solvent, and leaving group.</li>
+            <li>Benzylic and allylic halides are very reactive.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ORGANIC CHAPTER: ALCOHOLS, PHENOLS & ETHERS -->
+  <section class="page" id="organic-alcohols">
+    <div class="container">
+      <div class="chapter-header">
+        <h2>Alcohols, Phenols & Ethers</h2>
+        <div class="muted">Preparation, properties, acidity, Williamson synthesis.</div>
+      </div>
+      <div class="chapter-nav">
+        <a data-scroll="#ape-intro">Intro</a><a data-scroll="#ape-prep">Preparation</a><a data-scroll="#ape-mech">Mechanisms</a><a data-scroll="#ape-pyq">PYQs</a><a data-scroll="#ape-summary">Summary</a>
+      </div>
+      <div class="grid resp-2" id="ape-intro">
+        <div class="card">
+          <div class="title">Definitions & Properties</div>
+          <ul class="list">
+            <li>Alcohols: R–OH; Phenols: Ar–OH; Ethers: R–O–R’.</li>
+            <li>Acidity: phenol > alcohol due to resonance stabilization of phenoxide.</li>
+          </ul>
+        </div>
+        <div class="card" id="ape-prep">
+          <div class="title">Preparation</div>
+          <ul class="list">
+            <li>Hydration of alkenes (Markovnikov; with rearrangement).</li>
+            <li>From carbonyls by reduction (NaBH₄/LiAlH₄).</li>
+            <li>Williamson ether synthesis: R–ONa + R’–X → R–O–R’.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="grid resp-2" id="ape-mech">
+        <div class="card">
+          <div class="title">Williamson Ether (SVG)</div>
+          <div class="diagram zoomable" data-zoomable="Williamson Ether Synthesis">
+            <svg viewBox="0 0 420 180" aria-label="Williamson ether synthesis">
+              <text x="16" y="20" font-weight="700" fill="#0a3a79">Williamson Ether</text>
+              <text x="16" y="50">R–O⁻ Na⁺ + R’–X → R–O–R’ + NaX</text>
+              <path d="M40 80 h60" stroke="#00b894" stroke-width="2" marker-end="url(#arr2)"/>
+              <text x="16" y="84" font-size="12" fill="#00b894">O⁻ attacks R’–X (SN2)</text>
+              <defs><marker id="arr2" markerWidth="8" markerHeight="8" refX="5" refY="3" orient="auto"><path d="M0,0 L0,6 L6,3 z" fill="#00b894"/></marker></defs>
+            </svg>
+            <div class="cap">Use primary halide for good SN2 yield; avoid steric hindrance.</div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="title">Tests and Reactions</div>
+          <ul class="list">
+            <li>Lucas test: 3° alcohol reacts fastest.</li>
+            <li>Kolbe reaction (phenol to salicylic acid derivative).</li>
+            <li>Reimer–Tiemann (CHO group at ortho of phenol).</li>
+          </ul>
+        </div>
+      </div>
+      <div class="grid resp-2" id="ape-pyq">
+        <div class="card"><div class="title">PYQs</div>
+          <ul class="list">
+            <li>Explain acidity of phenols vs alcohols with resonance.</li>
+            <li>Predict product of Williamson reaction with given substrates.</li>
+          </ul>
+        </div>
+        <div class="card" id="ape-summary"><div class="title">Summary</div>
+          <ul class="list">
+            <li>Resonance increases acidity in phenols.</li>
+            <li>Williamson is SN2: choose primary halide for best results.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ORGANIC CHAPTER: ALDEHYDES, KETONES & CARBOXYLIC ACIDS -->
+  <section class="page" id="organic-carbonyl">
+    <div class="container">
+      <div class="chapter-header">
+        <h2>Aldehydes, Ketones & Carboxylic Acids</h2>
+        <div class="muted">Nucleophilic addition, Aldol and Cannizzaro, esterification, tests.</div>
+      </div>
+      <div class="chapter-nav">
+        <a data-scroll="#ak-intro">Intro</a><a data-scroll="#ak-mech">Mechanisms</a><a data-scroll="#ak-named">Named</a><a data-scroll="#ak-pyq">PYQs</a><a data-scroll="#ak-practice">Practice</a><a data-scroll="#ak-summary">Summary</a>
+      </div>
+
+      <div class="grid resp-2" id="ak-intro">
+        <div class="card">
+          <div class="title">Intro & Properties</div>
+          <ul class="list">
+            <li>Carbonyl carbon is electrophilic.</li>
+            <li>Aldehydes more reactive than ketones.</li>
+            <li>Carboxylic acids are acidic due to resonance stabilization of carboxylate.</li>
+          </ul>
+        </div>
+        <div class="card" id="ak-mech">
+          <div class="title">Mechanisms (SVG)</div>
+          <div class="diagram zoomable" data-zoomable="Aldol and Cannizzaro">
+            <svg viewBox="0 0 420 260" aria-label="Aldol and Cannizzaro reaction mechanisms">
+              <text x="16" y="20" font-weight="700" fill="#0a3a79">Aldol Condensation</text>
+              <text x="16" y="40" font-size="12">2 CH₃CHO → CH₃CH(OH)CH₂CHO (base)</text>
+              <path d="M16 60 h120" stroke="#00b894" stroke-width="2" marker-end="url(#arr3)"/>
+              <text x="16" y="80" font-size="12" fill="#00b894">Enolate attacks carbonyl</text>
+              <text x="16" y="110" font-weight="700" fill="#0a3a79">Cannizzaro (no α-H)</text>
+              <text x="16" y="130" font-size="12">2 HCHO + OH⁻ → HCOO⁻ + CH₃OH</text>
+              <path d="M16 150 h120" stroke="#ef4444" stroke-width="2" marker-end="url(#arr3)"/>
+              <defs><marker id="arr3" markerWidth="8" markerHeight="8" refX="5" refY="3" orient="auto"><path d="M0,0 L0,6 L6,3 z" fill="#64748b"/></marker></defs>
+            </svg>
+            <div class="cap">Aldol needs α-H. Cannizzaro occurs in aldehydes without α-H (e.g., HCHO).</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid resp-2" id="ak-named">
+        <div class="card">
+          <div class="title">Named Reactions</div>
+          <ul class="list">
+            <li>Aldol condensation</li>
+            <li>Cannizzaro reaction</li>
+            <li>Rosenmund reduction (acid chloride → aldehyde)</li>
+            <li>Stephen reduction (nitrile → aldehyde)</li>
+            <li>Fischer esterification (acid + alcohol → ester)</li>
+          </ul>
+        </div>
+        <div class="card" id="ak-pyq">
+          <div class="title">PYQs</div>
+          <ul class="list">
+            <li>Why benzaldehyde does not give aldol condensation?</li>
+            <li>Differentiate Tollen’s and Fehling’s tests.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="grid resp-2" id="ak-practice">
+        <div class="card">
+          <div class="title">Practice</div>
+          <ol class="list">
+            <li>Predict product of crossed aldol: acetone + benzaldehyde (base).</li>
+            <li>Give mechanism of Fischer esterification.</li>
+          </ol>
+        </div>
+        <div class="card" id="ak-summary">
+          <div class="title">Summary</div>
+          <ul class="list">
+            <li>Identify α-H to decide Aldol vs Cannizzaro.</li>
+            <li>Aldehydes are more reactive than ketones in nucleophilic addition.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ORGANIC CHAPTER: AMINES -->
+  <section class="page" id="organic-amines">
+    <div class="container">
+      <div class="chapter-header">
+        <h2>Amines</h2>
+        <div class="muted">Basicity, preparation, Hofmann and Gabriel synthesis, diazonium salts.</div>
+      </div>
+      <div class="chapter-nav">
+        <a data-scroll="#am-intro">Intro</a><a data-scroll="#am-prep">Preparation</a><a data-scroll="#am-reactions">Reactions</a><a data-scroll="#am-pyq">PYQs</a><a data-scroll="#am-summary">Summary</a>
+      </div>
+
+      <div class="grid resp-2" id="am-intro">
+        <div class="card">
+          <div class="title">Basics</div>
+          <ul class="list">
+            <li>Order of basicity in gas: 3° > 2° > 1° > NH₃; in water: 2° > 1° > 3° due to solvation.</li>
+            <li>Aniline less basic than cyclohexylamine (resonance with benzene reduces availability of lone pair).</li>
+          </ul>
+        </div>
+        <div class="card" id="am-prep">
+          <div class="title">Preparation</div>
+          <ul class="list">
+            <li>Hofmann bromamide: RCONH₂ + Br₂ + KOH → RNH₂ + K₂CO₃ + KBr</li>
+            <li>Gabriel: Phthalimide + RX → R–NH₂ (after hydrolysis).</li>
+          </ul>
+        </div>
+      </div>
+      <div class="grid resp-2" id="am-reactions">
+        <div class="card">
+          <div class="title">Diazonium Reactions (SVG)</div>
+          <div class="diagram zoomable" data-zoomable="Diazonium Transformations">
+            <svg viewBox="0 0 420 220" aria-label="Diazonium reactions">
+              <text x="16" y="20" font-weight="700" fill="#0a3a79">Ar–N₂⁺ transformations</text>
+              <text x="16" y="40" font-size="12">+ H₃PO₂ → Ar–H</text>
+              <text x="16" y="60" font-size="12">+ CuBr → Ar–Br (Sandmeyer)</text>
+              <text x="16" y="80" font-size="12">+ H₂O → Ar–OH</text>
+              <text x="16" y="100" font-size="12">+ KI → Ar–I</text>
+            </svg>
+            <div class="cap">Versatile conversions via diazonium salts.</div>
+          </div>
+        </div>
+        <div class="card" id="am-pyq">
+          <div class="title">PYQs</div>
+          <ul class="list">
+            <li>Explain basicity trend of methylamines in aqueous solution.</li>
+            <li>Write mechanism of Hofmann bromamide reaction.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="card" id="am-summary">
+        <div class="title">Summary</div>
+        <ul class="list">
+          <li>Solvation and resonance control basicity.</li>
+          <li>Gabriel synthesis avoids multiple alkylation.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ORGANIC CHAPTER: BIOMOLECULES -->
+  <section class="page" id="organic-biomolecules">
+    <div class="container">
+      <div class="chapter-header">
+        <h2>Biomolecules</h2>
+        <div class="muted">Carbohydrates, proteins, vitamins, nucleic acids.</div>
+      </div>
+      <div class="chapter-nav">
+        <a data-scroll="#bio-carbs">Carbs</a><a data-scroll="#bio-proteins">Proteins</a><a data-scroll="#bio-vitamins">Vitamins</a><a data-scroll="#bio-nucleic">Nucleic Acids</a><a data-scroll="#bio-summary">Summary</a>
+      </div>
+      <div class="grid resp-2" id="bio-carbs">
+        <div class="card">
+          <div class="title">Carbohydrates</div>
+          <ul class="list">
+            <li>Glucose (C₆H₁₂O₆): aldose; α and β anomers.</li>
+            <li>Disaccharides: sucrose, maltose, lactose.</li>
+            <li>Polysaccharides: starch, cellulose, glycogen.</li>
+          </ul>
+        </div>
+        <div class="card" id="bio-proteins">
+          <div class="title">Proteins</div>
+          <ul class="list">
+            <li>α-Amino acids form peptide bonds.</li>
+            <li>Primary to quaternary structures.</li>
+            <li>Denaturation by heat/chemicals.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="grid resp-2" id="bio-vitamins">
+        <div class="card">
+          <div class="title">Vitamins</div>
+          <table class="table">
+            <thead><tr><th>Vitamin</th><th>Type</th><th>Deficiency</th></tr></thead>
+            <tbody>
+              <tr><td>A</td><td>Fat-soluble</td><td>Night blindness</td></tr>
+              <tr><td>C</td><td>Water-soluble</td><td>Scurvy</td></tr>
+              <tr><td>D</td><td>Fat-soluble</td><td>Rickets</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="card" id="bio-nucleic">
+          <div class="title">Nucleic Acids</div>
+          <ul class="list">
+            <li>DNA: A=T, G≡C; double helix.</li>
+            <li>RNA types: mRNA, tRNA, rRNA.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="card" id="bio-summary">
+        <div class="title">Summary</div>
+        <ul class="list">
+          <li>Know structures and functions of biomolecules.</li>
+          <li>Memorize common deficiencies and roles of vitamins.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ORGANIC CHAPTER: POLYMERS -->
+  <section class="page" id="organic-polymers">
+    <div class="container">
+      <div class="chapter-header">
+        <h2>Polymers</h2>
+        <div class="muted">Addition vs condensation polymers, copolymers, biodegradable polymers.</div>
+      </div>
+      <div class="chapter-nav">
+        <a data-scroll="#poly-types">Types</a><a data-scroll="#poly-examples">Examples</a><a data-scroll="#poly-pyq">PYQs</a><a data-scroll="#poly-summary">Summary</a>
+      </div>
+      <div class="grid resp-2" id="poly-types">
+        <div class="card">
+          <div class="title">Types</div>
+          <ul class="list">
+            <li>Addition: PE, PP, PVC, PS.</li>
+            <li>Condensation: Nylon-6,6; PET; Bakelite.</li>
+            <li>Copolymer: SBR (styrene-butadiene rubber).</li>
+          </ul>
+        </div>
+        <div class="card" id="poly-examples">
+          <div class="title">Properties & Uses</div>
+          <ul class="list">
+            <li>Thermoplastics soften on heating; thermosetting do not.</li>
+            <li>Biodegradable: PHBV, polylactic acid.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="grid resp-2" id="poly-pyq">
+        <div class="card"><div class="title">PYQs</div>
+          <ul class="list">
+            <li>Differentiate addition and condensation polymerization with examples.</li>
+          </ul>
+        </div>
+        <div class="card" id="poly-summary"><div class="title">Summary</div>
+          <ul class="list">
+            <li>Know monomer→polymer mapping and uses.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ORGANIC CHAPTER: CHEMISTRY IN EVERYDAY LIFE -->
+  <section class="page" id="organic-everyday">
+    <div class="container">
+      <div class="chapter-header">
+        <h2>Chemistry in Everyday Life</h2>
+        <div class="muted">Drugs, detergents, food additives; action and side effects.</div>
+      </div>
+      <div class="chapter-nav">
+        <a data-scroll="#cel-drugs">Drugs</a><a data-scroll="#cel-detergents">Detergents</a><a data-scroll="#cel-food">Food Additives</a><a data-scroll="#cel-summary">Summary</a>
+      </div>
+      <div class="grid resp-2" id="cel-drugs">
+        <div class="card">
+          <div class="title">Drugs & Action</div>
+          <ul class="list">
+            <li>Antacids: neutralize excess acid (e.g., Mg(OH)₂).</li>
+            <li>Antihistamines: block histamine receptors.</li>
+            <li>Antibiotics: kill or inhibit bacteria (penicillin).</li>
+          </ul>
+        </div>
+        <div class="card" id="cel-detergents">
+          <div class="title">Soaps & Detergents</div>
+          <ul class="list">
+            <li>Soap: fatty acid salts; ineffective in hard water.</li>
+            <li>Detergents: sulfonates/sulfates; work in hard water.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="grid resp-2" id="cel-food">
+        <div class="card">
+          <div class="title">Food Additives</div>
+          <ul class="list">
+            <li>Preservatives (sodium benzoate), antioxidants (BHA), artificial sweeteners (aspartame).</li>
+          </ul>
+        </div>
+        <div class="card" id="cel-summary">
+          <div class="title">Summary</div>
+          <ul class="list">
+            <li>Learn definitions and common examples with uses and risks.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXTRA: FORMULA SHEETS -->
+  <section class="page" id="formulas">
+    <div class="container">
+      <h2>Formula Sheet (Chapter-wise)</h2>
+      <div class="grid cols-3">
+        <div class="card">
+          <div class="title">Solid State</div>
+          <div class="formula">ρ = zM / (N_A a³)</div>
+          <div class="formula">r_fcc = a/(2√2); r_bcc = √3 a/4</div>
+        </div>
+        <div class="card">
+          <div class="title">Solutions</div>
+          <div class="formula">ΔT_b = K_b m i; ΔT_f = K_f m i</div>
+          <div class="formula">π = i M R T</div>
+        </div>
+        <div class="card">
+          <div class="title">Electrochemistry</div>
+          <div class="formula">E = E° − (0.0591/n) log Q</div>
+          <div class="formula">ΔG° = −n F E°</div>
+        </div>
+        <div class="card">
+          <div class="title">Kinetics</div>
+          <div class="formula">t½ (1st) = 0.693/k</div>
+          <div class="formula">k = A e^(−E_a/RT)</div>
+        </div>
+        <div class="card">
+          <div class="title">Surface Chem</div>
+          <div class="formula">log(x/m) = log k + (1/n) log p</div>
+        </div>
+        <div class="card">
+          <div class="title">Conversions (Organic)</div>
+          <div class="formula">Alcohol → Halo: ROH + HX → RX + H₂O</div>
+          <div class="formula">Aldehyde + [O] → Acid; + [H] → Alcohol</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXTRA: TABLES & TRENDS -->
+  <section class="page" id="trends">
+    <div class="container">
+      <h2>Tables & Periodic Trends</h2>
+      <div class="grid resp-2">
+        <div class="card">
+          <div class="title">Periodic Trends</div>
+          <table class="table">
+            <thead><tr><th>Property</th><th>Across Period</th><th>Down Group</th></tr></thead>
+            <tbody>
+              <tr><td>Atomic radius</td><td>Decreases →</td><td>Increases ↓</td></tr>
+              <tr><td>Ionization enthalpy</td><td>Increases →</td><td>Decreases ↓</td></tr>
+              <tr><td>Electronegativity</td><td>Increases →</td><td>Decreases ↓</td></tr>
+              <tr><td>Metallic character</td><td>Decreases →</td><td>Increases ↓</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="card">
+          <div class="title">Solubility Rules (Quick)</div>
+          <ul class="list">
+            <li>Group 1 and NH₄⁺ salts are soluble.</li>
+            <li>Nitrates (NO₃⁻) are soluble.</li>
+            <li>Ag⁺, Pb²⁺ chlorides are insoluble (exceptions exist).</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXTRA: PRACTICE QUESTIONS -->
+  <section class="page" id="practice">
+    <div class="container">
+      <h2>Practice Questions</h2>
+      <div class="grid resp-2">
+        <div class="card">
+          <div class="title">MCQs</div>
+          <details><summary>1. In fcc, the number of atoms per unit cell is:</summary><div class="highlight">Answer: 4</div></details>
+          <details><summary>2. For a first-order reaction, half-life depends on:</summary><div class="highlight">Answer: Rate constant only</div></details>
+          <details><summary>3. Which is strongest field ligand?</summary><div class="highlight">Answer: CN⁻ (from spectrochemical series)</div></details>
+        </div>
+        <div class="card">
+          <div class="title">Numericals</div>
+          <details><summary>1. Calculate ΔT_b for 0.3 m glucose, K_b=0.52.</summary><div class="highlight">ΔT_b = 0.3 × 0.52 = 0.156 K</div></details>
+          <details><summary>2. E for Zn/Cu cell with [Zn²⁺]=0.01M, [Cu²⁺]=1M.</summary><div class="highlight">E ≈ 1.10 − 0.02955 log(0.01) = 1.159 V</div></details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXTRA: REACTION CHART -->
+  <section class="page" id="reaction-chart">
+    <div class="container">
+      <h2>Organic Reaction Chart (Conversions)</h2>
+      <div class="card">
+        <div class="diagram zoomable" data-zoomable="Reaction Map">
+          <svg viewBox="0 0 820 320" aria-label="Organic conversion chart">
+            <defs><marker id="arrx" markerWidth="8" markerHeight="8" refX="5" refY="3" orient="auto"><path d="M0,0 L0,6 L6,3 z" fill="#0a6cff"/></marker></defs>
+            <rect x="10" y="10" width="800" height="300" rx="16" fill="#ffffff"/>
+            <g font-size="12">
+              <rect x="40" y="40" width="140" height="40" rx="8" fill="#eef6ff" stroke="#bcd8ff"/><text x="55" y="65">Alkane (R–H)</text>
+              <rect x="240" y="40" width="140" height="40" rx="8" fill="#f4efff" stroke="#d7cbff"/><text x="250" y="65">Alkyl halide (R–X)</text>
+              <rect x="440" y="40" width="140" height="40" rx="8" fill="#ecfff8" stroke="#bbefd9"/><text x="455" y="65">Alcohol (R–OH)</text>
+              <rect x="640" y="40" width="140" height="40" rx="8" fill="#fff7e6" stroke="#ffd7a1"/><text x="650" y="65">Carbonyl (R=O)</text>
+              <!-- arrows -->
+              <line x1="180" y1="60" x2="240" y2="60" stroke="#0a6cff" marker-end="url(#arrx)"/>
+              <text x="180" y="52" fill="#0a6cff">Cl₂/hν</text>
+              <line x1="380" y1="60" x2="440" y2="60" stroke="#0a6cff" marker-end="url(#arrx)"/>
+              <text x="380" y="52" fill="#0a6cff">aq. KOH</text>
+              <line x1="580" y1="60" x2="640" y2="60" stroke="#0a6cff" marker-end="url(#arrx)"/>
+              <text x="580" y="52" fill="#0a6cff">PCC/[O]</text>
+              <!-- more nodes -->
+              <rect x="240" y="160" width="140" height="40" rx="8" fill="#eef6ff" stroke="#bcd8ff"/><text x="258" y="185">Ether (R–O–R’)</text>
+              <line x1="510" y1="80" x2="310" y2="160" stroke="#0a6cff" marker-end="url(#arrx)"/>
+              <text x="350" y="120" fill="#0a6cff">Williamson</text>
+              <rect x="640" y="160" width="140" height="40" rx="8" fill="#fff7e6" stroke="#ffd7a1"/><text x="662" y="185">Carboxylic acid</text>
+              <line x1="710" y1="80" x2="710" y2="160" stroke="#0a6cff" marker-end="url(#arrx)"/>
+              <text x="720" y="120" fill="#0a6cff">[O]</text>
+              <rect x="440" y="160" width="140" height="40" rx="8" fill="#ecfff8" stroke="#bbefd9"/><text x="468" y="185">Amine (R–NH₂)</text>
+              <line x1="310" y1="80" x2="510" y2="160" stroke="#0a6cff" marker-end="url(#arrx)"/>
+              <text x="400" y="120" fill="#0a6cff">NH₃ (alc.)</text>
+            </g>
+          </svg>
+          <div class="cap">Follow arrows to plan multi-step conversions.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXTRA: NAMED REACTIONS -->
+  <section class="page" id="named-reactions">
+    <div class="container">
+      <h2>Named Reactions (Quick Cards)</h2>
+      <div class="grid cols-3">
+        <div class="card"><div class="title">Aldol</div><div class="desc">Base-catalyzed coupling of carbonyls with α-H.</div></div>
+        <div class="card"><div class="title">Cannizzaro</div><div class="desc">Disproportionation of aldehydes without α-H.</div></div>
+        <div class="card"><div class="title">Kolbe</div><div class="desc">Phenoxide + CO₂ → o-Hydroxybenzoate.</div></div>
+        <div class="card"><div class="title">Reimer–Tiemann</div><div class="desc">Formylation of phenols (–CHO at ortho).</div></div>
+        <div class="card"><div class="title">Friedel–Crafts</div><div class="desc">Alkyl/acylation of aromatic rings (AlCl₃).</div></div>
+        <div class="card"><div class="title">Sandmeyer</div><div class="desc">Ar–N₂⁺ → Ar–X via Cu salts.</div></div>
+        <div class="card"><div class="title">Hofmann</div><div class="desc">Amide → amine (–CO removal).</div></div>
+        <div class="card"><div class="title">Gabriel</div><div class="desc">Phthalimide method to primary amine.</div></div>
+        <div class="card"><div class="title">Finkelstein</div><div class="desc">Halogen exchange (Cl/Br → I) in acetone.</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DOWNLOADS -->
+  <section class="page" id="downloads">
+    <div class="container">
+      <h2>Downloads</h2>
+      <div class="grid resp-2">
+        <div class="card">
+          <div class="title">PDF Notes</div>
+          <ul class="list">
+            <li><a download="Formula-Sheet.txt" href="data:text/plain;charset=utf-8,Class%2012%20Chemistry%20Formula%20Sheet%0A%0A1.%20Solid%20State%3A%20rho%20%3D%20zM%2F(Na%20a%5E3)%0A2.%20Electrochemistry%3A%20E%20%3D%20E0%20-%200.0591%2Fn%20log%20Q">Formula Sheet</a></li>
+            <li><a download="Reaction-Chart.txt" href="data:text/plain;charset=utf-8,Organic%20Reaction%20Chart%0AAlkane%20-%3E%20R-X%20(Cl2/hv)%0AR-X%20-%3E%20R-OH%20(aq.%20KOH)">Reaction Chart</a></li>
+            <li><a download="Named-Reactions.txt" href="data:text/plain;charset=utf-8,Named%20Reactions%0AAldol%2C%20Cannizzaro%2C%20Kolbe%2C%20Reimer-Tiemann%2C%20Friedel-Crafts%2C%20Sandmeyer%2C%20Hofmann%2C%20Gabriel%2C%20Finkelstein">Named Reactions</a></li>
+          </ul>
+        </div>
+        <div class="card">
+          <div class="title">Board/NEET/JEE Practice</div>
+          <ul class="list">
+            <li><a download="Board-Revision.txt" href="data:text/plain;charset=utf-8,Board%20Revision%20Checklist%0A-%20Read%20definitions%0A-%20Revise%20formulas%0A-%20Solve%20PYQs">Board Revision Checklist</a></li>
+            <li><a download="NEET-JEE-Foundation.txt" href="data:text/plain;charset=utf-8,NEET%2FJEE%20Foundation%0A-%20Concepts%20first%0A-%20Formulas%0A-%20Speed%20practice">NEET/JEE Foundation</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="note">All files are lightweight and printable. Use them for last-minute revision.</div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="page" id="about">
+    <div class="container">
+      <h2>About</h2>
+      <div class="grid resp-2">
+        <div class="card">
+          <div class="title">Our Mission</div>
+          <p>Make Chemistry easy for every student. We use simple English, clean diagrams, and exam-oriented notes that match NCERT.</p>
+          <ul class="list">
+            <li>Short paragraphs and bullet points</li>
+            <li>Step-by-step numericals</li>
+            <li>Clear mechanisms with arrows</li>
+          </ul>
+        </div>
+        <div class="card">
+          <div class="title">Who is this for?</div>
+          <ul class="list">
+            <li>Class 12 CBSE/NCERT students</li>
+            <li>Beginners and average learners</li>
+            <li>NEET/JEE foundation aspirants</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="page" id="contact">
+    <div class="container">
+      <h2>Contact</h2>
+      <div class="grid resp-2">
+        <form class="card" id="contactForm">
+          <div class="title">Feedback Form</div>
+          <label>Name<input class="input" name="name" required placeholder="Your name"></label>
+          <label>Email<input class="input" name="email" required type="email" placeholder="you@example.com"></label>
+          <label>Message<textarea class="textarea" name="message" required placeholder="Your feedback or request"></textarea></label>
+          <button class="btn btn-primary" type="submit">Send</button>
+          <div id="contactMsg" class="highlight hidden" style="margin-top:.6rem">Thank you! We received your message.</div>
+        </form>
+        <div class="card">
+          <div class="title">Support</div>
+          <p>Have a correction or a suggestion? Send us a message. We reply within 24–48 hours.</p>
+          <p class="muted">Tip: Mention chapter name and page section (e.g., “Electrochemistry → Formulas”).</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container grid resp-2">
+      <div>
+        <div class="brand"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a6cff"/><stop offset="1" stop-color="#00b894"/></linearGradient></defs><path fill="url(#g2)" d="M20 6h24l-3 8-1 2 10 26a12 12 0 1 1-22 9L18 17l-1-2-3-9h6Z"/></svg>Class 12 Chemistry</div>
+        <p class="muted">Simple notes, strong concepts. © <span id="yr"></span>. All rights reserved.</p>
+      </div>
+      <div>
+        <div class="title">Quick Links</div>
+        <div class="flex gap-2" style="flex-wrap:wrap">
+          <a class="badge" href="#chapters" data-route="chapters"><span class="dot"></span>Chapters</a>
+          <a class="badge" href="#formulas" data-route="formulas"><span class="dot"></span>Formulas</a>
+          <a class="badge" href="#practice" data-route="practice"><span class="dot"></span>Practice</a>
+          <a class="badge" href="#downloads" data-route="downloads"><span class="dot"></span>Downloads</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky FABs -->
+  <div class="sticky-cta">
+    <button class="fab" id="scrollTopBtn" title="Top" aria-label="Scroll to top">
+      <svg width="20" height="20" viewBox="0 0 24 24"><path d="M12 8l-6 6h12z" fill="currentColor"/></svg>
+    </button>
+    <button class="fab primary" id="quickNavBtn" title="Quick Nav (K)" aria-label="Quick Navigation">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M4 5h16v3H4zM4 11h16v3H4zM4 17h16v3H4z" stroke="currentColor" stroke-width="2"/></svg>
+    </button>
+  </div>
+
+  <!-- Zoom Modal -->
+  <div class="modal" id="zoomModal" aria-hidden="true" aria-label="Diagram Zoom">
+    <div class="modal-body">
+      <div id="zoomContent"></div>
+      <div class="cap" id="zoomCaption"></div>
+    </div>
+  </div>
+
+  <script>
+    // SPA Router
+    const pages = Array.from(document.querySelectorAll('.page'));
+    const navLinks = Array.from(document.querySelectorAll('[data-route]'));
+    const drawer = document.getElementById('mobileDrawer');
+    const mobileBtn = document.getElementById('mobileMenuBtn');
+
+    function showPage(route){
+      route = (route || location.hash.replace('#','') || 'home').toLowerCase();
+      // Map Extras root
+      if(route === 'extras') route = 'formulas';
+      let found = false;
+      pages.forEach(p=>{
+        if(p.id === route){p.classList.add('active'); found = true;}
+        else p.classList.remove('active');
+      });
+      if(!found){ // default
+        document.getElementById('home').classList.add('active');
+      }
+      // nav active
+      document.querySelectorAll('nav.primary a').forEach(a=>{
+        a.classList.toggle('active', a.getAttribute('href') === '#'+route);
+      });
+      // close drawer
+      drawer?.classList.remove('open');
+      // scroll to top
+      window.scrollTo({top:0, behavior:'smooth'});
+    }
+    window.addEventListener('hashchange', ()=>showPage());
+    navLinks.forEach(a=>a.addEventListener('click', (e)=>{
+      // For anchor-like quick switch
+      const route = a.getAttribute('data-route');
+      if(route){
+        location.hash = '#'+route;
+      }
+    }));
+    showPage();
+
+    // Mobile drawer
+    mobileBtn.addEventListener('click', ()=>drawer.classList.toggle('open'));
+
+    // Dark Mode
+    const darkToggle = document.getElementById('darkToggle');
+    function applyTheme(){
+      const val = localStorage.getItem('theme') || 'light';
+      document.documentElement.classList.toggle('dark', val === 'dark');
+      darkToggle.checked = (val === 'dark');
+      document.querySelector('meta[name="theme-color"]').setAttribute('content', val === 'dark' ? '#0b1220' : '#0a6cff');
+    }
+    darkToggle.addEventListener('change', ()=>{
+      localStorage.setItem('theme', darkToggle.checked ? 'dark' : 'light'); applyTheme();
+    });
+    if(!localStorage.getItem('theme')){ // initial by prefers-color-scheme
+      const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      localStorage.setItem('theme', prefersDark ? 'dark' : 'light');
+    }
+    applyTheme();
+
+    // Smooth scroll for chapter subnav
+    document.body.addEventListener('click', (e)=>{
+      const t = e.target.closest('[data-scroll]');
+      if(t){
+        e.preventDefault();
+        const sel = t.getAttribute('data-scroll');
+        const el = document.querySelector(sel);
+        if(el) el.scrollIntoView({behavior:'smooth', block:'start'});
+      }
+    });
+
+    // Scroll to top button
+    const scrollBtn = document.getElementById('scrollTopBtn');
+    scrollBtn.addEventListener('click', ()=>window.scrollTo({top:0, behavior:'smooth'}));
+    window.addEventListener('scroll', ()=>{
+      scrollBtn.style.display = (window.scrollY > 400) ? 'flex' : 'none';
+    });
+
+    // Diagram Zoom
+    const zoomModal = document.getElementById('zoomModal');
+    const zoomContent = document.getElementById('zoomContent');
+    const zoomCaption = document.getElementById('zoomCaption');
+    document.body.addEventListener('click', (e)=>{
+      const wrap = e.target.closest('[data-zoomable]');
+      if(wrap){
+        const svg = wrap.querySelector('svg')?.outerHTML || '';
+        const cap = wrap.querySelector('.cap')?.textContent || wrap.getAttribute('data-zoomable') || 'Diagram';
+        zoomContent.innerHTML = svg;
+        zoomCaption.textContent = cap;
+        zoomModal.classList.add('open');
+        zoomModal.setAttribute('aria-hidden','false');
+      }
+    });
+    zoomModal.addEventListener('click', (e)=>{
+      if(e.target === zoomModal) { zoomModal.classList.remove('open'); zoomModal.setAttribute('aria-hidden','true'); }
+    });
+    document.addEventListener('keydown', (e)=>{
+      if(e.key === 'Escape' && zoomModal.classList.contains('open')){
+        zoomModal.classList.remove('open');
+        zoomModal.setAttribute('aria-hidden','true');
+      }
+    });
+
+    // Contact form
+    const cForm = document.getElementById('contactForm');
+    cForm?.addEventListener('submit', (e)=>{
+      e.preventDefault();
+      document.getElementById('contactMsg').classList.remove('hidden');
+      cForm.reset();
+    });
+
+    // Quick Nav (K)
+    const quickBtn = document.getElementById('quickNavBtn');
+    const quickRoutes = [
+      {t:'Home', r:'home'},
+      {t:'Chapters', r:'chapters'},
+      {t:'Physical', r:'physical'},
+      {t:'Solid State', r:'physical-solid-state'},
+      {t:'Solutions', r:'physical-solutions'},
+      {t:'Electrochemistry', r:'physical-electrochemistry'},
+      {t:'Kinetics', r:'physical-kinetics'},
+      {t:'Surface Chemistry', r:'physical-surface'},
+      {t:'Inorganic', r:'inorganic'},
+      {t:'Isolation of Elements', r:'inorganic-isolation'},
+      {t:'p-Block', r:'inorganic-p-block'},
+      {t:'d/f-Block', r:'inorganic-df-block'},
+      {t:'Coordination', r:'inorganic-coordination'},
+      {t:'Organic', r:'organic'},
+      {t:'Haloalkanes', r:'organic-halo'},
+      {t:'Alcohols & Phenols', r:'organic-alcohols'},
+      {t:'Carbonyl Compounds', r:'organic-carbonyl'},
+      {t:'Amines', r:'organic-amines'},
+      {t:'Biomolecules', r:'organic-biomolecules'},
+      {t:'Polymers', r:'organic-polymers'},
+      {t:'Everyday Life', r:'organic-everyday'},
+      {t:'Formula Sheet', r:'formulas'},
+      {t:'Trends', r:'trends'},
+      {t:'Practice', r:'practice'},
+      {t:'Reaction Chart', r:'reaction-chart'},
+      {t:'Named Reactions', r:'named-reactions'},
+      {t:'Downloads', r:'downloads'},
+      {t:'About', r:'about'},
+      {t:'Contact', r:'contact'}
+    ];
+    function openQuickNav(){
+      const pick = prompt('Go to page:\n' + quickRoutes.map((o,i)=>`${i+1}. ${o.t}`).join('\n') + '\n\nType number or name:');
+      if(!pick) return;
+      let route=null;
+      const num = parseInt(pick,10);
+      if(!isNaN(num) && quickRoutes[num-1]) route = quickRoutes[num-1].r;
+      if(!route){
+        const f = quickRoutes.find(o=>o.t.toLowerCase().includes(pick.toLowerCase()));
+        if(f) route = f.r;
+      }
+      if(route){ location.hash = '#'+route; showPage(route); }
+    }
+    quickBtn.addEventListener('click', openQuickNav);
+    document.addEventListener('keydown', (e)=>{ if(e.key.toLowerCase()==='k' && !e.altKey && !e.ctrlKey && !e.metaKey) openQuickNav(); });
+
+    // Year
+    document.getElementById('yr').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
